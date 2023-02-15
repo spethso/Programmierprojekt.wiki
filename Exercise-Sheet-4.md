@@ -11,7 +11,7 @@ Persons which are at least 10 years old but 1.3 meters tall are eligible too but
 Persons younger than 10 years old or less than 1.3 meters tall are not eligible at all to ride the roller coaster.
 
 ### Tasks
-1. Impelement the `isElidibleToRide` operation according to the criteria.
+1. Implement the `isElidibleToRide` operation according to the criteria.
 2. Discuss whether the operation has difficulties to match the criteria in full detail regarding the return values.
 3. Think of a better solution and implement it.
 
@@ -70,10 +70,6 @@ Pay attention to potential preconditions.
 2. Print the sum of the digits calculated by the `calculateSumOfDigits` operation to the console.
 3. Implement an operation `Set<Integer> calculateReverseSumOfDigits(final int number)` which reverse engineers the potential numbers which `number` is the sum of the digits for and returns them as a set.
 
-### Note
-
-You may assume that the input integer is positive.
-
 
 ## Exercise: Number Guesser
 
@@ -91,6 +87,122 @@ _Note_: Google how to generate a random number and how to prompt the user for in
 5. Write a Java program that keeps track of the number of guesses the user has made and displays it to the user after they guess correctly.
 
 
+## Exercise: Pizza Disaster
+
+In this exercise, you will be given a Java program that attempts to make a pizza. 
+However, the code has some problems that result in unexpected exceptions being thrown. 
+Your task is to analyze the code and identify the correct output of the program.
+
+### Tasks
+
+1. Identify the correct output of the program.
+2. Explain the control flow of the program and the exceptions that may be thrown.
+3. Identify the try-catch blocks in the code and explain what they do.
+
+
+```java
+class Cooking {
+    public static void main(String[] args) {
+        try {
+            String ingredient1 = "flour";
+            String ingredient2 = "water";
+            String ingredient3 = "yeast";
+            String ingredient4 = "salt";
+            String ingredient5 = "sugar";
+            String ingredient6 = "oil";
+            String ingredient7 = "tomato sauce";
+            String ingredient8 = "cheese";
+            int temperature = 425;
+            Dough dough = new Dough(ingredient1, ingredient2, ingredient3, ingredient4, ingredient5, ingredient6);
+            Pizza pizza = new Pizza(dough, ingredient7, ingredient8, temperature);
+            System.out.println(pizza);
+        } catch (Exception e) {
+            System.out.println("An error occurred: " + e.getMessage());
+        }
+    }
+}
+
+class Dough {
+    private String ingredient1;
+    private String ingredient2;
+    private String ingredient3;
+    private String ingredient4;
+    private String ingredient5;
+    private String ingredient6;
+
+    public Dough(String ingredient1, String ingredient2, String ingredient3, String ingredient4, String ingredient5, String ingredient6) {
+        this.ingredient1 = ingredient1;
+        this.ingredient2 = ingredient2;
+        this.ingredient3 = ingredient3;
+        this.ingredient4 = ingredient4;
+        this.ingredient5 = ingredient5;
+        this.ingredient6 = ingredient6;
+    }
+
+    public boolean isMixed() throws MixingException {
+        if (ingredient1.equals("flour") && ingredient2.equals("water") && ingredient3.equals("yeast") && ingredient4.equals("salt") && ingredient5.equals("sugar") && ingredient6.equals("oil")) {
+            return true;
+        } else {
+            throw new MixingException("Dough ingredients are not mixed properly");
+        }
+    }
+}
+
+class Pizza {
+    private Dough dough;
+    private String ingredient7;
+    private String ingredient8;
+    private int temperature;
+
+    public Pizza(Dough dough, String ingredient7, String ingredient8, int temperature) throws CookingException {
+        this.dough = dough;
+        this.ingredient7 = ingredient7;
+        this.ingredient8 = ingredient8;
+        this.temperature = temperature;
+        cook();
+    }
+
+    private void cook() throws CookingException {
+        try {
+            if (!dough.isMixed()) {
+                throw new CookingException("Cannot cook pizza, dough is not mixed properly");
+            }
+            if (temperature < 400 || temperature > 450) {
+                throw new CookingException("Cannot cook pizza, temperature is not within range");
+            }
+            System.out.println("Cooking pizza...");
+        } catch (CookingException e) {
+            throw e;
+        } catch (Exception e) {
+            throw new CookingException("Error cooking pizza: " + e.getMessage());
+        } finally {
+            System.out.println("Pizza is done");
+        }
+    }
+
+    @Override
+    public String toString() {
+        return "Pizza{" +
+                "dough=" + dough +
+                ", ingredient7='" + ingredient7 + '\'' +
+                ", ingredient8='" + ingredient8 + '\'' +
+                ", temperature=" + temperature +
+                '}';
+    }
+}
+
+class MixingException extends Exception {
+    public MixingException(String message) {
+        super(message);
+    }
+}
+
+class CookingException extends Exception {
+    public CookingException(String message) {
+        super(message);
+    }
+}
+```
 
 
 
