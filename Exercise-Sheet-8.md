@@ -75,4 +75,32 @@ Create a set of classes to represent different types of vehicles. All vehicles h
 
 5. Create a main class that creates instances of each class and prints out their attributes.
 
-Make sure to follow the rules for clean code and use appropriate naming conventions for classes and operations.
+## Exercise: Composition (Bookshelf and Book Class)
+
+Create a `Bookshelf` class that represents a collection of books. The `Bookshelf` class should have the following properties:
+
+- A list of books (use an ArrayList to store the books)
+- A maximum capacity (number of books that the bookshelf can hold)
+
+The `Bookshelf` class should also have the following operations:
+
+- An operation to add a book to the bookshelf. If the bookshelf is already at maximum capacity, the operation should print an error message and not add the book.
+- An operation to remove a book from the bookshelf. If the bookshelf is empty, the operation should print an error message and not remove a book.
+- An operation to get the total number of pages of all the books on the bookshelf.
+
+Create a `Book` class that represents a book. The `Book` class should have the following properties:
+
+- A title
+- An author
+- A number of pages
+
+The `Book` class should also have the following operations:
+
+- A constructor that takes in the title, author, and number of pages as arguments.
+- Getter operations for the title, author, and number of pages properties.
+
+Finally, create a `main` method that creates a `Bookshelf` object and adds several `Book` objects to it. The `main` method should also call the `getNumPages` operation of the `Bookshelf` object and print the total number of pages of all the books on the bookshelf.
+
+### Bonus
+
+Implement an operation in the `Book` class that checks whether two books are equal. Two books are considered equal if they have the same title, author, and number of pages.
