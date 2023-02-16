@@ -104,3 +104,25 @@ Finally, create a `main` method that creates a `Bookshelf` object and adds sever
 ### Bonus
 
 Implement an operation in the `Book` class that checks whether two books are equal. Two books are considered equal if they have the same title, author, and number of pages.
+
+## Exercise: Generics and Collections (Shopping Cart)
+
+Create a class `ShoppingCart` which represents a shopping cart for an online store, using Generics to allow the type of items to be specified at runtime. This shopping cart should support the following operations:
+
+1. `void addItem(T item)`: Adds the specified item to the cart.
+2. `void removeItem(T item)`: Removes the specified item from the cart.
+3. `void clearCart()`: Removes all items from the cart.
+4. `int getCartSize()`: Returns the number of items in the cart.
+5. `boolean contains(T item)`: Returns true if the cart contains the specified item.
+6. `List<T> getCartItems()`: Returns a List containing all the items in the cart.
+
+In addition to these operations, `ShoppingCart` should have a constructor that creates an empty cart.
+
+To test your implementation, write a class `Main` that does the following:
+
+1. Creates an instance of the `ShoppingCart` class, specifying a type parameter of `Product`.
+2. Creates several `Product` objects and adds them to the cart.
+3. Calls the `getCartSize` operation and prints the result.
+4. Calls the `contains` operation to check if a specific item is in the cart and prints the result.
+5. Calls the `removeItem` operation to remove a specific item from the cart.
+6. Calls the `getCartItems` operation to get a list of all the items in the cart and prints the result.
