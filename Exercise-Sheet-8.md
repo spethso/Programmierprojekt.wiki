@@ -2,7 +2,7 @@
 
 In this exercise sheet, you will learn to develop object-oriented source code to solve various tasks. 
 
-## Exercise: Inheritance
+## Exercise: Inheritance (Animals)
 
 ### Part 1: Animal Inheritance
 
@@ -40,3 +40,39 @@ Now, imagine you are creating a zoo simulation. In addition to the animal hierar
 ### Part 3: Challenge
 
 For a challenge, consider adding a `Fish` class to the animal hierarchy and a corresponding `FishEnclosure` class that implements the `Enclosure` interface and only allows `Fish` objects to be added. Update the `Zoo` class to allow for `FishEnclosure` objects and add a `displayEnclosures` method that prints the names and types of each enclosure in the zoo to the console.
+
+## Exercise: Inheritance (Vehicles)
+
+### Task
+
+Create a set of classes to represent different types of vehicles. All vehicles have a make, model, year, and weight. Some vehicles also have additional attributes. For example, a car has a number of doors and a truck has a cargo capacity. You should use inheritance to create a hierarchy of vehicle classes, with a base class representing the common attributes and methods, and derived classes representing the specific types of vehicles.
+
+1. Create an abstract class called "Vehicle" with the following attributes and methods:
+- `make`: a string representing the make of the vehicle
+- `model`: a string representing the model of the vehicle
+- `year`: an integer representing the year the vehicle was made
+- `weight`: a double representing the weight of the vehicle in pounds
+- a constructor to initialize these attributes
+- abstract methods: `getFuelType()` and `getMileage()`
+
+2. Create a subclass of "Vehicle" called "Car" with the following additional attributes and methods:
+- `doors`: an integer representing the number of doors on the car
+- a constructor to initialize these attributes
+- an implementation of the `getFuelType()` method that returns "gasoline" 
+- an implementation of the `getMileage()` method that returns the mileage of the car
+
+3. Create a subclass of "Vehicle" called "Truck" with the following additional attributes and methods:
+- `cargoCapacity`: a double representing the maximum weight of cargo that the truck can carry in pounds
+- a constructor to initialize these attributes
+- an implementation of the `getFuelType()` method that returns "diesel"
+- an implementation of the `getMileage()` method that returns the mileage of the truck
+
+4. Create a subclass of "Car" called "SportsCar" with the following additional attributes and methods:
+- `hasSpoiler`: a boolean representing whether the sports car has a spoiler or not
+- a constructor to initialize these attributes
+- an implementation of the `getMileage()` method that returns a higher mileage value than the parent class
+
+5. Create a main class that creates instances of each class and prints out their attributes.
+
+Make sure to follow the rules for clean code and use appropriate naming conventions for classes and methods.
+
