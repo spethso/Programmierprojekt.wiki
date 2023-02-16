@@ -16,63 +16,63 @@ Consider the following hierarchy of animal classes:
     * Eagle
     * Pigeon
 
-### Tasks
+#### Tasks
 
-1. Create a `Animal` class that has a `name` field and a `speak` method that prints `"Hello, I'm an animal"` to the console.
+
+1. Create an `Animal` class that has a `name` field and a `speak` operation that prints `"Hello, I'm an animal"` to the console.
 2. Create a `Mammal` class that inherits from `Animal` and adds a `breed` field.
 3. Create a `Bird` class that inherits from `Animal` and adds a `wingspan` field.
 4. Create `Cat`, `Dog`, `Eagle`, and `Pigeon` classes that inherit from `Mammal` and `Bird` respectively, and add a `color` field to each.
-5. Override the `speak` method in each subclass to print a message specific to the animal type. For example, the `speak` method in the `Cat` class should print `"Meow!"`.
+5. Override the `speak` operation in each subclass to print a message specific to the animal type. For example, the `speak` operation in the `Cat` class should print `"Meow!"`.
 
 ### Part 2: Zoo
 
 Now, imagine you are creating a zoo simulation. In addition to the animal hierarchy above, you want to represent different types of enclosures. You decide to create a `Zoo` class to manage the animals and enclosures.
 
-### Tasks
+#### Tasks
 
-1. Create a `Zoo` class that has an `ArrayList` of `Animal` objects and a `displayAnimals` method that prints the name and type of each animal in the zoo to the console.
-2. Add methods to the `Zoo` class to add and remove animals from the zoo.
-3. Create a `Enclosure` interface with methods for adding and removing animals from the enclosure.
+1. Create a `Zoo` class that has an `ArrayList` of `Animal` objects and a `displayAnimals` operation that prints the name and type of each animal in the zoo to the console.
+2. Add operations to the `Zoo` class to add and remove animals from the zoo.
+3. Create an `Enclosure` interface with operations for adding and removing animals from the enclosure.
 4. Create a `MammalEnclosure` class that implements the `Enclosure` interface and only allows `Mammal` objects to be added.
 5. Create a `BirdEnclosure` class that implements the `Enclosure` interface and only allows `Bird` objects to be added.
-6. Add methods to the `Zoo` class for adding and removing enclosures. 
+6. Add operations to the `Zoo` class for adding and removing enclosures. 
 
 ### Part 3: Challenge
 
-For a challenge, consider adding a `Fish` class to the animal hierarchy and a corresponding `FishEnclosure` class that implements the `Enclosure` interface and only allows `Fish` objects to be added. Update the `Zoo` class to allow for `FishEnclosure` objects and add a `displayEnclosures` method that prints the names and types of each enclosure in the zoo to the console.
+For a challenge, consider adding a `Fish` class to the animal hierarchy and a corresponding `FishEnclosure` class that implements the `Enclosure` interface and only allows `Fish` objects to be added. Update the `Zoo` class to allow for `FishEnclosure` objects and add a `displayEnclosures` operation that prints the names and types of each enclosure in the zoo to the console.
 
 ## Exercise: Inheritance (Vehicles)
 
 ### Task
 
-Create a set of classes to represent different types of vehicles. All vehicles have a make, model, year, and weight. Some vehicles also have additional attributes. For example, a car has a number of doors and a truck has a cargo capacity. You should use inheritance to create a hierarchy of vehicle classes, with a base class representing the common attributes and methods, and derived classes representing the specific types of vehicles.
+Create a set of classes to represent different types of vehicles. All vehicles have a make, model, year, and weight. Some vehicles also have additional attributes. For example, a car has a number of doors and a truck has a cargo capacity. You should use inheritance to create a hierarchy of vehicle classes, with a base class representing the common attributes and operations, and derived classes representing the specific types of vehicles.
 
-1. Create an abstract class called "Vehicle" with the following attributes and methods:
+1. Create an abstract class called "Vehicle" with the following attributes and operations:
 - `make`: a string representing the make of the vehicle
 - `model`: a string representing the model of the vehicle
 - `year`: an integer representing the year the vehicle was made
 - `weight`: a double representing the weight of the vehicle in pounds
 - a constructor to initialize these attributes
-- abstract methods: `getFuelType()` and `getMileage()`
+- abstract operations: `getFuelType()` and `getMileage()`
 
-2. Create a subclass of "Vehicle" called "Car" with the following additional attributes and methods:
+2. Create a subclass of "Vehicle" called "Car" with the following additional attributes and operations:
 - `doors`: an integer representing the number of doors on the car
 - a constructor to initialize these attributes
-- an implementation of the `getFuelType()` method that returns "gasoline" 
-- an implementation of the `getMileage()` method that returns the mileage of the car
+- an implementation of the `getFuelType()` operation that returns "gasoline" 
+- an implementation of the `getMileage()` operation that returns the mileage of the car
 
-3. Create a subclass of "Vehicle" called "Truck" with the following additional attributes and methods:
+3. Create a subclass of "Vehicle" called "Truck" with the following additional attributes and operations:
 - `cargoCapacity`: a double representing the maximum weight of cargo that the truck can carry in pounds
 - a constructor to initialize these attributes
-- an implementation of the `getFuelType()` method that returns "diesel"
-- an implementation of the `getMileage()` method that returns the mileage of the truck
+- an implementation of the `getFuelType()` operation that returns "diesel"
+- an implementation of the `getMileage()` operation that returns the mileage of the truck
 
-4. Create a subclass of "Car" called "SportsCar" with the following additional attributes and methods:
+4. Create a subclass of "Car" called "SportsCar" with the following additional attributes and operations:
 - `hasSpoiler`: a boolean representing whether the sports car has a spoiler or not
 - a constructor to initialize these attributes
-- an implementation of the `getMileage()` method that returns a higher mileage value than the parent class
+- an implementation of the `getMileage()` operation that returns a higher mileage value than the parent class
 
 5. Create a main class that creates instances of each class and prints out their attributes.
 
-Make sure to follow the rules for clean code and use appropriate naming conventions for classes and methods.
-
+Make sure to follow the rules for clean code and use appropriate naming conventions for classes and operations.
