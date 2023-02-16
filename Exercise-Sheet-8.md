@@ -76,3 +76,36 @@ Create a set of classes to represent different types of vehicles. All vehicles h
 5. Create a main class that creates instances of each class and prints out their attributes.
 
 Make sure to follow the rules for clean code and use appropriate naming conventions for classes and operations.
+
+## Exercise: Inheritance (Computer Game)
+
+### Task
+
+Create a set of classes to represent a simple computer game. The game should have a player and a set of enemies. The player should be able to move around the game world, and the enemies should move randomly around the game world and attack the player if they get too close.
+
+1. Create a class called "Player" with the following attributes and operations:
+- `position`: a two-dimensional vector representing the player's position in the game world
+- `health`: an integer representing the player's current health points
+- a constructor to initialize these attributes
+- an operation called `move` that takes a two-dimensional vector as a parameter and updates the player's position accordingly
+- an operation called `takeDamage` that reduces the player's health by a specified amount
+
+2. Create a class called "Enemy" with the following attributes and operations:
+- `position`: a two-dimensional vector representing the enemy's position in the game world
+- `health`: an integer representing the enemy's current health points
+- a constructor to initialize these attributes
+- an operation called `moveRandomly` that updates the enemy's position to a new random location in the game world
+- an operation called `attack` that takes a `Player` object as a parameter and reduces the player's health by a specified amount if the player is within a certain distance from the enemy.
+
+3. Create a class called "Game" with the following attributes and operations:
+- a `Player` object
+- a list of `Enemy` objects
+- a constructor that initializes the player and enemy objects
+- an operation called `update` that updates the position of all enemies and checks if they are close enough to the player to attack
+- an operation called `printStatus` that prints out the current status of the player and enemies.
+
+4. Modify the "Game" class to use composition rather than inheritance. Instead of having the `Game` class inherit from the `Player` and `Enemy` classes, have it contain instances of those classes and delegate operations to them.
+
+5. Create a main class that creates an instance of the `Game` class and runs the game loop. The game loop should update the game state, print out the status, and wait for a short amount of time before repeating.
+
+Make sure to follow the rules for clean code and use appropriate naming conventions for classes and operations. Also, make sure to properly encapsulate the data and operations of each class to minimize coupling between objects.
