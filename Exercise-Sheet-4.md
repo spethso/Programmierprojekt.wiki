@@ -86,6 +86,29 @@ _Note_: Google how to generate a random number and how to prompt the user for in
 4. Write a Java program that provides feedback to the user after each guess, telling them whether their guess was too high or too low.
 5. Write a Java program that keeps track of the number of guesses the user has made and displays it to the user after they guess correctly.
 
+## Exercise: FizzBuzz
+
+Write a program that prints numbers from 1 to 100. For multiples of three, print "Fizz" instead of the number, and for multiples of five, print "Buzz". For numbers that are multiples of both three and five, print "FizzBuzz".
+
+Here's an example output for the first few numbers:
+
+1
+2
+Fizz
+4
+Buzz
+Fizz
+7
+8
+Fizz
+Buzz
+11
+Fizz
+13
+14
+FizzBuzz
+...
+
 
 ## Exercise: Pizza Disaster
 
@@ -203,6 +226,85 @@ class CookingException extends Exception {
     }
 }
 ```
+
+## Exercise: Exception Handling
+
+You are given a Java program with complex nested control flow using branching, throwing of exceptions, and try-catch statements. Your task is to identify the correct output of the program.
+
+### Code
+
+```java
+public class ExceptionHandlingExample {
+    public static void main(String[] args) {
+        try {
+            int result = divide(100, 2);
+            System.out.println("Result is: " + result);
+        } catch (ArithmeticException e) {
+            System.out.println(e.getMessage());
+        }
+    }
+
+    public static int divide(int x, int y) {
+        int result = 0;
+        try {
+            if (x < 0) {
+                throw new IllegalArgumentException("x must be non-negative");
+            }
+            if (y == 0) {
+                throw new ArithmeticException("Cannot divide by zero");
+            }
+            if (y == 1) {
+                return x;
+            }
+            try {
+                result = x / y;
+            } catch (RuntimeException e) {
+                throw e;
+            } catch (Exception e) {
+                throw new RuntimeException(e);
+            } finally {
+                System.out.println("Done with division");
+            }
+            if (result > 100) {
+                throw new ArithmeticException("Result is too large");
+            }
+        } catch (IllegalArgumentException e) {
+            System.out.println(e.getMessage());
+        } catch (ArithmeticException e) {
+            throw e;
+        } catch (Exception e) {
+            System.out.println("An error occurred: " + e.getMessage());
+        } finally {
+            System.out.println("End of program");
+        }
+        return result;
+    }
+}
+```
+
+## Exercise: Exception Handling
+
+You are tasked with implementing a class to represent a bank account. Your `BankAccount` class has a `balance` field that holds the current balance of the account. The `BankAccount` class also has two methods, `deposit` and `withdraw`, that allow deposits and withdrawals from the account.
+
+However, these methods have not yet been implemented to handle the possible exceptions that may occur when performing these operations.
+
+### Tasks
+
+1. Implement the `BankAccount` class with the following requirements:
+   - The class should have a `balance` field that holds the current balance of the account.
+   - The class should have a `deposit` method that takes a `double` argument representing the amount to be deposited, and adds it to the `balance` field. If the amount to be deposited is negative, the method should throw an `IllegalArgumentException` with the message "Amount to deposit must be positive".
+   - The class should have a `withdraw` method that takes a `double` argument representing the amount to be withdrawn, and subtracts it from the `balance` field. If the amount to be withdrawn is negative, the method should throw an `IllegalArgumentException` with the message "Amount to withdraw must be positive". If the amount to be withdrawn is greater than the current balance, the method should throw an `InsufficientFundsException` with the message "Insufficient funds for withdrawal".
+2. Create a new instance of the `BankAccount` class with a balance of 1000.0.
+3. Call the `deposit` method with an amount of -500.0 and handle the `IllegalArgumentException` that is thrown by printing the error message to the console.
+4. Call the `deposit` method with an amount of 500.0 and print the updated balance to the console.
+5. Call the `withdraw` method with an amount of -200.0 and handle the `IllegalArgumentException` that is thrown by printing the error message to the console.
+6. Call the `withdraw` method with an amount of 2000.0 and handle the `InsufficientFundsException` that is thrown by printing the error message to the console.
+7. Call the `withdraw` method with an amount of 500.0 and print the updated balance to the console.
+
+### Notes
+
+- You should implement your own `InsufficientFundsException` class for task 1.
+- The `withdraw` method should not allow the balance to go negative, so if the amount to be withdrawn is greater than the current balance, the method should not modify the balance field and instead throw an `InsufficientFundsException`.
 
 
 
