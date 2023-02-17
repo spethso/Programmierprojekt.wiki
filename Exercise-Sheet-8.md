@@ -105,6 +105,29 @@ Finally, create a `main` method that creates a `Bookshelf` object and adds sever
 
 Implement an operation in the `Book` class that checks whether two books are equal. Two books are considered equal if they have the same title, author, and number of pages.
 
+## Exercise: Polymorphism (Employee)
+
+Create a Java program that demonstrates the use of polymorphism in object-oriented programming in the context of an employee management system. The program should consist of the following classes:
+
+1. An abstract class called `Employee` that has the following attributes:
+
+   - `String name`: the name of the employee.
+   - `double salary`: the salary of the employee.
+
+   The `Employee` class should also have an abstract operation called `calculatePay()` that returns the pay for the employee based on their salary.
+
+2. Two subclasses that extend the `Employee` class:
+
+   - `SalariedEmployee` that has a constructor that takes a `name` and `salary` parameter, and implements the `calculatePay()` operation to return the employee's salary divided by 12 (for monthly pay).
+   - `HourlyEmployee` that has a constructor that takes a `name` and `hourlyRate` parameter, and an additional attribute `hoursWorked`, and implements the `calculatePay()` operation to return the employee's hourly rate times the hours worked.
+
+3. A `PayrollSystem` class that contains a `main()` method. In the `main()` method, create an array of `Employee` objects that includes one `SalariedEmployee` and one `HourlyEmployee`. Loop through the array and call the `calculatePay()` operation for each object, and print the name of the employee and their pay to the console.
+
+The output of your program should look like the following:
+
+`John Smith: $4000.00
+Jane Doe: $800.00`
+
 ## Exercise: Generics and Collections (Shopping Cart)
 
 Create a class `ShoppingCart` which represents a shopping cart for an online store, using Generics to allow the type of items to be specified at runtime. This shopping cart should support the following operations:
