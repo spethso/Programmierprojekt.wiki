@@ -2,6 +2,56 @@
 
 In this exercise sheet, you will learn to develop object-oriented source code to solve various tasks. 
 
+## Exercise: Library Management System
+
+You have been tasked with building a library management system. The system should allow users to borrow books, return books, and search for books in the library.
+
+### Requirements
+
+1. A `Book` class should be defined with the following attributes:
+   - `title` (String)
+   - `author` (String)
+   - `isbn` (String)
+2. A `LibraryItem` class should be defined with the following attributes:
+   - `itemNumber` (int)
+   - `borrower` (String)
+3. A `Library` class should be defined which has the following capabilities:
+   - Add books to the library
+   - Borrow a book from the library
+   - Return a book to the library
+   - Search for a book in the library
+
+### Implementation
+
+1. The `LibraryItem` class should implement `Comparable<LibraryItem>`, which allows it to be sorted by item number.
+2. The `Book` class should inherit from `LibraryItem`.
+3. The `Library` class should contain a `List<LibraryItem>` to store the books in the library. Use composition to achieve this.
+4. The `Library` class should have an operation to add a book to the library. Use a generic operation to ensure that only `Book` objects can be added to the library.
+5. The `Library` class should have an operation to borrow a book. When a book is borrowed, the `borrower` attribute of the `LibraryItem` object should be set to the name of the borrower.
+6. The `Library` class should have an operation to return a book. When a book is returned, the `borrower` attribute of the `LibraryItem` object should be set to `null`.
+7. The `Library` class should have an operation to search for a book by its `title` or `author`. Use polymorphism to achieve this. The search operation should return a list of `Book` objects that match the search criteria.
+8. The `Library` class should have an operation to sort the books by item number. Use the `Collections.sort()` operation to achieve this.
+
+### Example Usage
+
+```java
+// Create a new library
+Library library = new Library();
+
+// Add some books to the library
+library.addBook(new Book("The Hobbit", "J.R.R. Tolkien", "123456789"));
+library.addBook(new Book("To Kill a Mockingbird", "Harper Lee", "987654321"));
+
+// Borrow a book from the library
+library.borrowBook("The Hobbit", "Alice");
+
+// Search for a book in the library
+List<Book> searchResults = library.search("To Kill a Mockingbird");
+
+// Return a book to the library
+library.returnBook("The Hobbit");
+```
+
 ## Exercise: Inheritance (Animals)
 
 ### Part 1: Animal Inheritance
@@ -44,7 +94,7 @@ For a challenge, consider adding a `Fish` class to the animal hierarchy and a co
 
 ## Exercise: Inheritance (Vehicles)
 
-### Task
+### Tasks
 
 Create a set of classes to represent different types of vehicles. All vehicles have a make, model, year, and weight. Some vehicles also have additional attributes. For example, a car has a number of doors and a truck has a cargo capacity. You should use inheritance to create a hierarchy of vehicle classes, with a base class representing the common attributes and operations, and derived classes representing the specific types of vehicles.
 
@@ -104,6 +154,31 @@ Finally, create a `main` method that creates a `Bookshelf` object and adds sever
 ### Bonus
 
 Implement an operation in the `Book` class that checks whether two books are equal. Two books are considered equal if they have the same title, author, and number of pages.
+
+## Exercise: Polymorphism (Employee)
+
+Create a Java program that demonstrates the use of polymorphism in object-oriented programming in the context of an employee management system. The program should consist of the following classes:
+
+1. An abstract class called `Employee` that has the following attributes:
+
+   - `String name`: the name of the employee.
+   - `double salary`: the salary of the employee.
+
+   The `Employee` class should also have an abstract operation called `calculatePay()` that returns the pay for the employee based on their salary.
+
+2. Two subclasses that extend the `Employee` class:
+
+   - `SalariedEmployee` that has a constructor that takes a `name` and `salary` parameter, and implements the `calculatePay()` operation to return the employee's salary divided by 12 (for monthly pay).
+   - `HourlyEmployee` that has a constructor that takes a `name` and `hourlyRate` parameter, and an additional attribute `hoursWorked`, and implements the `calculatePay()` operation to return the employee's hourly rate times the hours worked.
+
+3. A `PayrollSystem` class that contains a `main()` method. In the `main()` method, create an array of `Employee` objects that includes one `SalariedEmployee` and one `HourlyEmployee`. Loop through the array and call the `calculatePay()` operation for each object, and print the name of the employee and their pay to the console.
+
+The output of your program should look like the following:
+
+```
+John Smith: $4000.00
+Jane Doe: $800.00
+```
 
 ## Exercise: Generics and Collections (Shopping Cart)
 
