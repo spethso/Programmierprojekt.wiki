@@ -2,6 +2,40 @@
 
 In this exercise sheet, you will learn to read and understand the structure of simple Java programs.
 
+## Exercise: Implementing a Basic Java Program
+
+You will implement a basic Java program to calculate the total cost of a purchase at a store to practice the Java syntax.
+
+### Tasks
+
+1. Create a new Java class called `Purchase`.
+2. Declare a public static void main method.
+3. Declare a local variable of type double called `price` and initialize it to a value of your choice.
+4. Declare a local variable of type int called `quantity` and initialize it to a value of your choice.
+5. Declare a local variable of type double called `discountRate` and initialize it to a value of your choice.
+6. Calculate the total cost of the purchase by multiplying the `price` by the `quantity` and subtracting the product by the product of `price`, `quantity`, and `discountRate`.
+7. Assign the result to a new variable called `totalCost`.
+8. Print the value of `totalCost` using the System.out.println method.
+
+### Example
+
+Here is an example of a Java program that calculates the total cost of a purchase:
+
+```java
+public class Purchase {
+    public static void main(String[] args) {
+        double price = 10.0;
+        int quantity = 3;
+        double discountRate = 0.2;
+        
+        double totalCost = price * quantity - price * quantity * discountRate;
+        
+        System.out.println("The total cost of the purchase is: $" + totalCost);
+    }
+}
+```
+
+
 ## Exercise: Working with a Bank Account
 
 You have been given a program that models a bank account.
