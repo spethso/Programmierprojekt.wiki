@@ -2,7 +2,7 @@
 
 In this exercise sheet, you will learn to use Lambdas and Java Streams APIs to solve various exercises. 
 
-## Exercise: Filtering and Mapping with Lambdas and Streams
+## Exercise: Filtering and Mapping with Lambdas and Streams 1
 
 ### Requirements
 
@@ -43,3 +43,60 @@ You have a list of integers, a list of strings, and you want to perform some ope
 11. Use a lambda expression to map each string in the list to its length.
 
 12. Use a stream to print out the resulting list of string lengths.
+
+## Exercise: Filtering and Mapping with Lambdas and Streams 2
+
+### Requirements
+
+1. Your solution should be implemented in a single Java file.
+
+2. Use appropriate variable names, and follow the clean code principles.
+
+3. Your solution should not contain any hardcoded values.
+
+4. You are not allowed to modify the original list of products.
+
+5. You should define and use appropriate lambdas to achieve the desired output.
+
+6. Use the appropriate methods in the Java Streams API to achieve the desired output.
+
+### Tasks
+
+You have a list of `Product` objects with their names, prices, and categories, and you want to perform some operations on them using lambdas and streams. Your task is to write a Java program that does the following:
+
+1. Create a list of `Product` objects with the following values:
+
+```
+[
+{ name: "Apple", price: 1.20, category: "Fruit" },
+{ name: "Banana", price: 0.80, category: "Fruit" },
+{ name: "Orange", price: 1.00, category: "Fruit" },
+{ name: "Carrot", price: 0.50, category: "Vegetable" },
+{ name: "Broccoli", price: 1.80, category: "Vegetable" },
+{ name: "Chicken", price: 3.50, category: "Meat" },
+{ name: "Beef", price: 5.20, category: "Meat" },
+{ name: "Salmon", price: 6.30, category: "Fish" },
+{ name: "Tuna", price: 4.80, category: "Fish" },
+{ name: "Milk", price: 2.00, category: "Dairy" },
+{ name: "Cheese", price: 3.40, category: "Dairy" },
+{ name: "Yogurt", price: 1.50, category: "Dairy" },
+]
+```
+
+2. Use a lambda expression to filter out all products with a price less than 2.00.
+
+3. Use a lambda expression to map each product in the list to a string containing the name and category separated by a colon.
+
+4. Use a stream to print out the resulting list of product strings.
+
+5. Use a lambda expression to filter out all products that are not in the "Meat" category.
+
+6. Use a lambda expression to map each meat product in the list to a string containing the name and price separated by a colon.
+
+7. Use a stream to print out the resulting list of meat product strings.
+
+8. Use a lambda expression to filter out all products that are not in the "Dairy" category and have a price greater than or equal to 2.00.
+
+9. Use a lambda expression to map each dairy product in the list to a string containing the name and price separated by a colon.
+
+10. Use a stream to print out the resulting list of dairy product strings.
