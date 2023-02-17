@@ -94,7 +94,7 @@ For a challenge, consider adding a `Fish` class to the animal hierarchy and a co
 
 ## Exercise: Inheritance (Vehicles)
 
-### Task
+### Tasks
 
 Create a set of classes to represent different types of vehicles. All vehicles have a make, model, year, and weight. Some vehicles also have additional attributes. For example, a car has a number of doors and a truck has a cargo capacity. You should use inheritance to create a hierarchy of vehicle classes, with a base class representing the common attributes and operations, and derived classes representing the specific types of vehicles.
 
