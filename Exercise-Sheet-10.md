@@ -58,7 +58,7 @@ You have a list of integers, a list of strings, and you want to perform some ope
 
 5. You should define and use appropriate lambdas to achieve the desired output.
 
-6. Use the appropriate methods in the Java Streams API to achieve the desired output.
+6. Use the appropriate operations in the Java Streams API to achieve the desired output.
 
 ### Tasks
 
