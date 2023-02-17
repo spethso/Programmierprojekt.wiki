@@ -75,25 +75,24 @@ public class ArrayUtilitiesTest {
 
 3. Run the JUnit test suite, and ensure that all tests pass.
 
-4. Add more test cases to the `ArrayUtilitiesTest` class to test the remaining operations in the `ArrayUtilities` class.
-Add more test cases to the ArrayUtilitiesTest class to test the remaining operations in the ArrayUtilities class, including:
+4. Add more test cases to the `ArrayUtilitiesTest` class to test the remaining operations in the `ArrayUtilities` class:
 
-* A test case for the reverse operation that tests an empty array.
+  * A test case for the reverse operation that tests an empty array.
 
-* A test case for the reverse operation that tests an array with a single element.
+  * A test case for the reverse operation that tests an array with a single element.
 
-* A test case for the sum operation that tests an empty array.
+  * A test case for the sum operation that tests an empty array.
 
-* A test case for the contains operation that tests an array that does not contain the specified value.
+  * A test case for the contains operation that tests an array that does not contain the specified value.
 
-* A test case for the contains operation that tests an empty array.
+  * A test case for the contains operation that tests an empty array.
 
-* A test case for the contains operation that tests an array with a single element.
+  * A test case for the contains operation that tests an array with a single element.
 
 5. Add more test cases to the `ArrayUtilitiesTest` class to test edge cases and corner cases for the operations.
 
-* A test case for the reverse operation that tests an array with an odd number of elements.
+  * A test case for the reverse operation that tests an array with an odd number of elements.
 
-* A test case for the reverse operation that tests an array with an even number of elements.
+  * A test case for the reverse operation that tests an array with an even number of elements.
 
-* A test case for the sum operation that tests an array with negative numbers.
+  * A test case for the sum operation that tests an array with negative numbers.
