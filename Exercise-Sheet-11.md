@@ -2,9 +2,34 @@
 
 In this exercise sheet, you will learn to test source code with JUnit to solve various exercises. 
 
-## Exercise: Testing with JUnit 1
+## Exercise: Testing an Email Address Validator with JUnit
 
-# Exercise: Testing with JUnit
+In this exercise, you will write a JUnit test suite for a Java class named `EmailAddressValidator`, which provides an operation to validate an email address.
+
+1. Create a new Java project in your favorite IDE, and create a new Java file named `EmailAddressValidator.java`.
+
+2. In the `EmailAddressValidator` class, implement the email address validation logic as per the following requirements:
+
+- An email address must contain a single "@" character.
+- The "@" character cannot be the first or last character in the email address.
+- The email address must have a valid top-level domain (e.g., ".com", ".edu", ".org").
+- The email address cannot contain any spaces.
+
+3. Create a new Java file named `EmailAddressValidatorTest.java`, and write test cases for the `validate` operation in the `EmailAddressValidator` class. You should include test cases that cover the following scenarios:
+
+- Valid email addresses that meet all of the validation requirements.
+- Invalid email addresses that fail one or more of the validation requirements, such as email addresses with multiple "@" characters, or email addresses with invalid top-level domains.
+- Edge cases, such as email addresses with only one character, or email addresses with the longest possible length.
+
+4. Run the JUnit test suite, and ensure that all tests pass.
+
+5. Add more test cases to the `EmailAddressValidatorTest` class to cover additional edge cases and scenarios that you think may not have been covered in step 3.
+
+6. Refactor the `validate` operation in the `EmailAddressValidator` class to improve its performance, and ensure that all of the tests still pass.
+
+Make sure that your test cases are well-organized, easy to read, and cover all possible scenarios for the `validate` operation in the `EmailAddressValidator` class.
+
+## Exercise: Testing an ArrayUtilities with JUnit
 
 Suppose you are tasked with writing a class named `ArrayUtilities` that contains various utility operations for working with arrays. Your task is to write a JUnit test suite that thoroughly tests all of the operations in this class.
 
