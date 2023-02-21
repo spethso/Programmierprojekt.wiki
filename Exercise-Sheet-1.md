@@ -97,4 +97,4 @@ Also consider how objects and primitive datatypes are stored in Java.
 
 
 
-**Next Sheet**: [_Foundation of object usage_](Exercise-Sheet-4)
+**Next Sheet**: [_Foundation of object usage_](Exercise-Sheet-2)
