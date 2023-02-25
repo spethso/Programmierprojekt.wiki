@@ -53,7 +53,7 @@ You are tasked with writing a program that generates the sum of the first `n` pr
 
 ### Tasks
 
-1. Write a Java program that generates the sum of the first 20 prime numbers using a while loop. You may use the `boolean isPrime(int n)` method provided in the code template.
+1. Write a Java program that generates the sum of the first 20 prime numbers using a while loop. You may use the `boolean isPrime(int n)` operation provided in the code template.
 2. Print the sum of the first 20 prime numbers to the console.
 
 
@@ -284,27 +284,27 @@ public class ExceptionHandlingExample {
 
 ## Exercise: Exception Handling
 
-You are tasked with implementing a class to represent a bank account. Your `BankAccount` class has a `balance` field that holds the current balance of the account. The `BankAccount` class also has two methods, `deposit` and `withdraw`, that allow deposits and withdrawals from the account.
+You are tasked with implementing a class to represent a bank account. Your `BankAccount` class has a `balance` field that holds the current balance of the account. The `BankAccount` class also has two operations, `deposit` and `withdraw`, that allow deposits and withdrawals from the account.
 
-However, these methods have not yet been implemented to handle the possible exceptions that may occur when performing these operations.
+However, these operations have not yet been implemented to handle the possible exceptions that may occur when performing these operations.
 
 ### Tasks
 
 1. Implement the `BankAccount` class with the following requirements:
    - The class should have a `balance` field that holds the current balance of the account.
-   - The class should have a `deposit` method that takes a `double` argument representing the amount to be deposited, and adds it to the `balance` field. If the amount to be deposited is negative, the method should throw an `IllegalArgumentException` with the message "Amount to deposit must be positive".
-   - The class should have a `withdraw` method that takes a `double` argument representing the amount to be withdrawn, and subtracts it from the `balance` field. If the amount to be withdrawn is negative, the method should throw an `IllegalArgumentException` with the message "Amount to withdraw must be positive". If the amount to be withdrawn is greater than the current balance, the method should throw an `InsufficientFundsException` with the message "Insufficient funds for withdrawal".
+   - The class should have a `deposit` operation that takes a `double` argument representing the amount to be deposited, and adds it to the `balance` field. If the amount to be deposited is negative, the operation should throw an `IllegalArgumentException` with the message "Amount to deposit must be positive".
+   - The class should have a `withdraw` operation that takes a `double` argument representing the amount to be withdrawn, and subtracts it from the `balance` field. If the amount to be withdrawn is negative, the operation should throw an `IllegalArgumentException` with the message "Amount to withdraw must be positive". If the amount to be withdrawn is greater than the current balance, the operation should throw an `InsufficientFundsException` with the message "Insufficient funds for withdrawal".
 2. Create a new instance of the `BankAccount` class with a balance of 1000.0.
-3. Call the `deposit` method with an amount of -500.0 and handle the `IllegalArgumentException` that is thrown by printing the error message to the console.
-4. Call the `deposit` method with an amount of 500.0 and print the updated balance to the console.
-5. Call the `withdraw` method with an amount of -200.0 and handle the `IllegalArgumentException` that is thrown by printing the error message to the console.
-6. Call the `withdraw` method with an amount of 2000.0 and handle the `InsufficientFundsException` that is thrown by printing the error message to the console.
-7. Call the `withdraw` method with an amount of 500.0 and print the updated balance to the console.
+3. Call the `deposit` operation with an amount of -500.0 and handle the `IllegalArgumentException` that is thrown by printing the error message to the console.
+4. Call the `deposit` operation with an amount of 500.0 and print the updated balance to the console.
+5. Call the `withdraw` operation with an amount of -200.0 and handle the `IllegalArgumentException` that is thrown by printing the error message to the console.
+6. Call the `withdraw` operation with an amount of 2000.0 and handle the `InsufficientFundsException` that is thrown by printing the error message to the console.
+7. Call the `withdraw` operation with an amount of 500.0 and print the updated balance to the console.
 
 ### Notes
 
 - You should implement your own `InsufficientFundsException` class for task 1.
-- The `withdraw` method should not allow the balance to go negative, so if the amount to be withdrawn is greater than the current balance, the method should not modify the balance field and instead throw an `InsufficientFundsException`.
+- The `withdraw` operation should not allow the balance to go negative, so if the amount to be withdrawn is greater than the current balance, the operation should not modify the balance field and instead throw an `InsufficientFundsException`.
 
 
 

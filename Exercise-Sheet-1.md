@@ -9,13 +9,13 @@ You will implement a basic Java program to calculate the total cost of a purchas
 ### Tasks
 
 1. Create a new Java class called `Purchase`.
-2. Declare a public static void main method.
+2. Declare a public static void main operation.
 3. Declare a local variable of type double called `price` and initialize it to a value of your choice.
 4. Declare a local variable of type int called `quantity` and initialize it to a value of your choice.
 5. Declare a local variable of type double called `discountRate` and initialize it to a value of your choice.
 6. Calculate the total cost of the purchase by multiplying the `price` by the `quantity` and subtracting the product by the product of `price`, `quantity`, and `discountRate`.
 7. Assign the result to a new variable called `totalCost`.
-8. Print the value of `totalCost` using the System.out.println method.
+8. Print the value of `totalCost` using the `System.out.println` operation.
 
 ### Example
 

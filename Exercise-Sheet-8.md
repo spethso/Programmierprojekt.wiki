@@ -149,7 +149,7 @@ The `Book` class should also have the following operations:
 - A constructor that takes in the title, author, and number of pages as arguments.
 - Getter operations for the title, author, and number of pages properties.
 
-Finally, create a `main` method that creates a `Bookshelf` object and adds several `Book` objects to it. The `main` method should also call the `getNumPages` operation of the `Bookshelf` object and print the total number of pages of all the books on the bookshelf.
+Finally, create a `main` operation that creates a `Bookshelf` object and adds several `Book` objects to it. The `main` operation should also call the `getNumPages` operation of the `Bookshelf` object and print the total number of pages of all the books on the bookshelf.
 
 ### Bonus
 
@@ -171,7 +171,7 @@ Create a Java program that demonstrates the use of polymorphism in object-orient
    - `SalariedEmployee` that has a constructor that takes a `name` and `salary` parameter, and implements the `calculatePay()` operation to return the employee's salary divided by 12 (for monthly pay).
    - `HourlyEmployee` that has a constructor that takes a `name` and `hourlyRate` parameter, and an additional attribute `hoursWorked`, and implements the `calculatePay()` operation to return the employee's hourly rate times the hours worked.
 
-3. A `PayrollSystem` class that contains a `main()` method. In the `main()` method, create an array of `Employee` objects that includes one `SalariedEmployee` and one `HourlyEmployee`. Loop through the array and call the `calculatePay()` operation for each object, and print the name of the employee and their pay to the console.
+3. A `PayrollSystem` class that contains a `main()` operation. In the `main()` operation, create an array of `Employee` objects that includes one `SalariedEmployee` and one `HourlyEmployee`. Loop through the array and call the `calculatePay()` operation for each object, and print the name of the employee and their pay to the console.
 
 The output of your program should look like the following:
 

@@ -14,25 +14,25 @@ The `Rectangle` class has the following attributes:
 - `length`: the length of the rectangle (type: double)
 - `width`: the width of the rectangle (type: double)
 
-The `Rectangle` class has the following methods:
+The `Rectangle` class has the following operations:
 
 - `getLength()`: returns the length of the rectangle
 - `getWidth()`: returns the width of the rectangle
-- `setLength(double length)`: sets the length of the rectangle to the specified value
-- `setWidth(double width)`: sets the width of the rectangle to the specified value
+- `setLength(final double length)`: sets the length of the rectangle to the specified value
+- `setWidth(final double width)`: sets the width of the rectangle to the specified value
 - `getArea()`: returns the area of the rectangle (i.e., length * width)
 
 ### Tasks
 
-1. Create a new method in the `Rectangle` class called `getPerimeter()` that returns the perimeter of the rectangle (i.e., 2 * length + 2 * width).
+1. Create a new operation in the `Rectangle` class called `getPerimeter()` that returns the perimeter of the rectangle (i.e., 2 * length + 2 * width).
 2. Modify the `Rectangle` class to include a constructor that takes in the length and width of the rectangle as parameters.
-3. Create a new method in the `Rectangle` class called `getDiagonal()` that returns the diagonal length of the rectangle (i.e., sqrt(length^2 + width^2)).
-4. Create a new method in the `Rectangle` class called `isSquare()` that returns a boolean value indicating whether the rectangle is a square (i.e., if length == width).
-5. Create a new method in the `Rectangle` class called `scale(double scaleFactor)` that scales the rectangle by the given factor. This method should multiply the length and width by the scale factor.
+3. Create a new operation in the `Rectangle` class called `getDiagonal()` that returns the diagonal length of the rectangle (i.e., sqrt(length^2 + width^2)).
+4. Create a new operation in the `Rectangle` class called `isSquare()` that returns a boolean value indicating whether the rectangle is a square (i.e., if length == width).
+5. Create a new operation in the `Rectangle` class called `scale(final double scaleFactor)` that scales the rectangle by the given factor. This operation should multiply the length and width by the scale factor.
 
-Note: You may need to import the `java.lang.Math` package to use the `sqrt()` method.
+Note: You may need to import the `java.lang.Math` package to use the `sqrt()` operation.
 
-After completing the above tasks, create an instance of the `Rectangle` class in your `main()` method and test out the various methods you have created. Additionally, create a few more instances of `Rectangle` and test out the new `isSquare()` and `scale()` methods.
+After completing the above tasks, create an instance of the `Rectangle` class in your `main()` operation and test out the various operations you have created. Additionally, create a few more instances of `Rectangle` and test out the new `isSquare()` and `scale()` operations.
 
 
 ## Exercise: Banking 101
@@ -46,22 +46,22 @@ The `BankAccount` class has the following attributes:
 - `balance`: the balance of the bank account (type: double)
 - `accountNumber`: the account number of the bank account (type: int)
 
-The `BankAccount` class has the following methods:
+The `BankAccount` class has the following operations:
 
 - `getBalance()`: returns the balance of the bank account
 - `getAccountNumber()`: returns the account number of the bank account
-- `deposit(double amount)`: adds the specified amount to the balance of the bank account
-- `withdraw(double amount)`: subtracts the specified amount from the balance of the bank account
-- `toString()`: returns a string representation of the bank account in the format "Account Number: <account number>, Balance: $<balance>"
+- `deposit(final double amount)`: adds the specified amount to the balance of the bank account
+- `withdraw(final double amount)`: subtracts the specified amount from the balance of the bank account
+- `toString()`: returns a string representation of the bank account in the format "Account Number: {account number}, Balance: ${balance}"
 
 ### Tasks
 
-1. Create a new method in the `BankAccount` class called `transferTo(BankAccount otherAccount, double amount)` that transfers the specified amount from the current bank account to the other bank account. For example, if the current bank account has a balance of $100 and the other bank account has a balance of $50, and the transfer amount is $25, the new balances should be $75 for the current bank account and $75 for the other bank account.
-2. Create a new method in the `BankAccount` class called `addInterest(double rate)` that adds interest to the bank account based on the specified interest rate. For example, if the current balance is $100 and the interest rate is 5%, the new balance should be $105.
-3. Create a new method in the `BankAccount` class called `getNetBalance()` that returns the balance of the bank account after subtracting any negative balances due to overdrafts. For example, if the balance of the bank account is -50, the `getNetBalance()` method should return 0.
+1. Create a new operation in the `BankAccount` class called `transferTo(final BankAccount otherAccount, final double amount)` that transfers the specified amount from the current bank account to the other bank account. For example, if the current bank account has a balance of $100 and the other bank account has a balance of $50, and the transfer amount is $25, the new balances should be $75 for the current bank account and $75 for the other bank account.
+2. Create a new operation in the `BankAccount` class called `addInterest(final double rate)` that adds interest to the bank account based on the specified interest rate. For example, if the current balance is $100 and the interest rate is 5%, the new balance should be $105.
+3. Create a new operation in the `BankAccount` class called `getNetBalance()` that returns the balance of the bank account after subtracting any negative balances due to overdrafts. For example, if the balance of the bank account is -50, the `getNetBalance()` operation should return 0.
 
 
-After completing the above tasks, create an instance of the `BankAccount` class in your `main()` method and test out the various methods you have created.
+After completing the above tasks, create an instance of the `BankAccount` class in your `main()` operation and test out the various operations you have created.
 
 ## Exercise: A Restaurant's Tale
 
@@ -74,12 +74,12 @@ The `Restaurant` class has the following attributes:
 - `tables`: an array of `Table` objects representing the tables in the restaurant
 - `menuItems`: an array of `MenuItem` objects representing the items on the restaurant's menu
 
-The `Restaurant` class has the following methods:
+The `Restaurant` class has the following operations:
 
 - `getTables()`: returns the `tables` array
 - `getMenuItems()`: returns the `menuItems` array
-- `findTable(int tableNumber)`: returns the `Table` object with the specified table number, or `null` if no such table exists
-- `findMenuItem(String itemName)`: returns the `MenuItem` object with the specified item name, or `null` if no such item exists
+- `findTable(final int tableNumber)`: returns the `Table` object with the specified table number, or `null` if no such table exists
+- `findMenuItem(final String itemName)`: returns the `MenuItem` object with the specified item name, or `null` if no such item exists
 
 The `Table` class has the following attributes:
 
@@ -87,12 +87,12 @@ The `Table` class has the following attributes:
 - `seats`: an integer representing the number of seats at the table
 - `occupied`: a boolean representing whether the table is currently occupied
 
-The `Table` class has the following methods:
+The `Table` class has the following operations:
 
 - `getTableNumber()`: returns the `tableNumber`
 - `getSeats()`: returns the `seats`
 - `isOccupied()`: returns the `occupied`
-- `setOccupied(boolean isOccupied)`: sets the `occupied` attribute to the specified value
+- `setOccupied(final boolean isOccupied)`: sets the `occupied` attribute to the specified value
 
 The `MenuItem` class has the following attributes:
 
@@ -100,7 +100,7 @@ The `MenuItem` class has the following attributes:
 - `description`: a string representing a description of the menu item
 - `price`: a double representing the price of the menu item
 
-The `MenuItem` class has the following methods:
+The `MenuItem` class has the following operations:
 
 - `getItemName()`: returns the `itemName`
 - `getDescription()`: returns the `description`
@@ -108,14 +108,14 @@ The `MenuItem` class has the following methods:
 
 ### Tasks
 
-1. Add a new method to the `Restaurant` class called `findUnoccupiedTable(int partySize)` that finds an unoccupied table with enough seats for the specified party size, or `null` if no such table exists.
-2. Add a new method to the `Restaurant` class called `getTotalRevenue()` that returns the total revenue earned by the restaurant from all orders.
-3. Add a new method to the `Table` class called `getOccupancyPercentage()` that returns the percentage of time the table has been occupied (i.e., the ratio of time the table has been occupied to the total time the restaurant has been open). You can assume that the restaurant is open 12 hours per day.
-4. Add a new method to the `MenuItem` class called `isVegetarian()` that returns `true` if the menu item is vegetarian (i.e., if its description includes the word "vegetarian") and `false` otherwise.
+1. Add a new operation to the `Restaurant` class called `findUnoccupiedTable(final int partySize)` that finds an unoccupied table with enough seats for the specified party size, or `null` if no such table exists.
+2. Add a new operation to the `Restaurant` class called `getTotalRevenue()` that returns the total revenue earned by the restaurant from all orders.
+3. Add a new operation to the `Table` class called `getOccupancyPercentage()` that returns the percentage of time the table has been occupied (i.e., the ratio of time the table has been occupied to the total time the restaurant has been open). You can assume that the restaurant is open 12 hours per day.
+4. Add a new operation to the `MenuItem` class called `isVegetarian()` that returns `true` if the menu item is vegetarian (i.e., if its description includes the word "vegetarian") and `false` otherwise.
 
-After completing the above tasks, create an instance of the `Restaurant` class in your `main()` method and test out the various methods you have created.
+After completing the above tasks, create an instance of the `Restaurant` class in your `main()` operation and test out the various operations you have created.
 
-Note: You should not need to create any new classes for this exercise. Instead, you will be adding new methods to the existing classes.
+Note: You should not need to create any new classes for this exercise. Instead, you will be adding new operations to the existing classes.
 
 
 
