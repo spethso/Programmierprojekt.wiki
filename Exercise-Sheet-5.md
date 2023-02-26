@@ -119,4 +119,4 @@ Note: You should not need to create any new classes for this exercise. Instead, 
 
 
 
-**Next Sheet**: [_Creating own Java Classes_](Exercise-Sheet-7)
+**Next Sheet**: [_Identify errors and classify them into error classes (e.g., static dynamic errors)_](Exercise-Sheet-6)

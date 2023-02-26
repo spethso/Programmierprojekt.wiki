@@ -1,4 +1,4 @@
-# Exercise Sheet: Foundations of Object Usage
+# Exercise Sheet: Foundations of Objects, Classes, and Object Usage
 
 In this exercise sheet, you will practice the instantiation and basic usage of objects based on a given API.
 
@@ -91,4 +91,4 @@ In this exercise, we will create a Student Enrollment System API that will allow
 15. Print the list of students that are enrolled in the first course again to show that the student was dropped.
 
 
-**Next Sheet**: [_Understanding and Usage of Given APIs_](Exercise-Sheet-3)
+**Next Sheet**: [_Control Flow Structures_](Exercise-Sheet-3)
