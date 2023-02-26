@@ -5,6 +5,7 @@ Enjoy the course, and good luck!
 
 ### Exercise sheets
 
+0. [_Objects and Classes_](Exercise-Sheet-0)
 1. [_Structure of Java programms_](Exercise-Sheet-1)
 2. [_Foundations of objects (e.g., class, object instantiation, operation calls)_](Exercise-Sheet-2)
 3. [_Control flow structures_](Exercise-Sheet-3)
