@@ -287,7 +287,7 @@ public class ExceptionHandlingExample {
 }
 ```
 
-## Exercise: Exception Handling
+## Exercise: Banking Account Exceptions
 
 You are tasked with implementing a class to represent a bank account. Your `BankAccount` class has a `balance` field that holds the current balance of the account. The `BankAccount` class also has two operations, `deposit` and `withdraw`, that allow deposits and withdrawals from the account.
 
