@@ -19,6 +19,12 @@ Enjoy the course, and good luck!
 
 ### Preparation
 
-Please make sure you have Java 19 and git installed.
+Please make sure you have [Java 19](https://jdk.java.net/19/) and [git](https://git-scm.com/) installed.
+Use can use git either via the command line, the IDE of your choice, or a graphical git client, e.g., [GitKraken](https://www.gitkraken.com/).
+Make sure you can switch between branches with the tool of your choice.
+For an IDE, you can use [IntelliJ Idea](https://www.jetbrains.com/de-de/idea/), [Visual Studio Code](https://code.visualstudio.com/), or [Eclipse](https://www.eclipse.org/downloads/).
+
+You can clone the ["Programmierprojekt" repository](https://github.com/spethso/Programmierprojekt) or optionally fork and clone it.
+A git introduction will be part of the course. 
 
 **Next Sheet**: [_Understanding and usage of given APIs_](Exercise-Sheet-1)
