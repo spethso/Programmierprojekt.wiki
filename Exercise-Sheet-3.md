@@ -4,7 +4,7 @@ In this exercise sheet, you will practice different control flow structures.
 
 ## Exercise: Roller Coaster
 
-The `com.example.rollercoaster` includes a `Person` class and a `RollerCoaster` class. 
+The package `de.phl.programmingproject.rollercoaster` includes a `Person` class and a `RollerCoaster` class. 
 The `RollerCoaster` class has a `boolean isEligibleToRide(final Person person)` operation that takes a `Person` object and checks if the person is eligible to ride the roller coaster. 
 Eligible on their own are persons which are at least 12 years old and 1.5 meters tall. 
 Persons which are at least 10 years old but 1.3 meters tall are eligible too but require an adult.
@@ -19,7 +19,7 @@ Persons younger than 10 years old or less than 1.3 meters tall are not eligible 
 ## Exercise: A Strangely Familiar Game 
 
 You are developing a game where players can choose from different characters to play as.
-The game should be located in the `com.example.switch` package.
+The game should be located in the `de.phl.programmingproject.game` package.
 Each character has a unique ability that can be activated by pressing a button. 
 The available characters are:
 
@@ -53,8 +53,9 @@ You are tasked with writing a program that generates the sum of the first `n` pr
 
 ### Tasks
 
-1. Write a Java program that generates the sum of the first 20 prime numbers using a while loop. You may use the `boolean isPrime(int n)` operation provided in the code template.
-2. Print the sum of the first 20 prime numbers to the console.
+1. Implement the `boolean isPrime(final int n)` operation which is located in the `MathHelper` class of the `de.phl.programmingproject.math` package.
+2. Write a Java program in the `MathHelper` class that generates the sum of the first 20 prime numbers using a while loop.
+3. Print the sum of the first 20 prime numbers to the console.
 
 
 ## Exercise: Sum of Digits
@@ -63,6 +64,7 @@ You are tasked with writing a Java program that includes an operation called `in
 The operation takes a positive integer `n` and calculates the sum of its digits. 
 For example, the sum of the digits of the number `1234` is `1 + 2 + 3 + 4 = 10`.
 Pay attention to potential preconditions.
+Implement the program in the `MathHelper` package.
 
 ### Tasks
 
@@ -76,6 +78,7 @@ Pay attention to potential preconditions.
 You are tasked with writing a Java program that generates a random number between 1 and 100, and allows the user to guess the number. 
 The program should provide feedback to the user after each guess, telling them whether their guess was too high or too low. 
 The program should also keep track of the number of guesses the user has made.
+Implement the program in the `NumberGuesser` class which is located in the `de.phl.programmingproject.math` package.
 _Note_: Google how to generate a random number and how to prompt the user for input in the standard command line.
 
 ### Tasks
@@ -109,6 +112,7 @@ Fizz
 FizzBuzz
 ...
 
+Implement the program in the `FizzBuzz` class which is located in the `de.phl.programmingproject.fizzbuzz` package.
 
 ## Exercise: Pizza Disaster
 
@@ -136,7 +140,7 @@ class Cooking {
             String ingredient7 = "tomato sauce";
             String ingredient8 = "cheese";
             int temperature = 425;
-            Dough dough = new Dough(ingredient1, ingredient2, ingredient3, ingredient4, ingredient5, ingredient6);
+            Dough dough = new Dough(ingredient1, ingredient3, ingredient3, ingredient4, ingredient5, ingredient6);
             Pizza pizza = new Pizza(dough, ingredient7, ingredient8, temperature);
             System.out.println(pizza);
         } catch (Exception e) {
@@ -229,7 +233,8 @@ class CookingException extends Exception {
 
 ## Exercise: Exception Handling
 
-You are given a Java program with complex nested control flow using branching, throwing of exceptions, and try-catch statements. Your task is to identify the correct output of the program.
+You are given a Java program with complex nested control flow using branching, throwing of exceptions, and try-catch statements. 
+Your task is to identify the correct output of the program.
 
 ### Code
 
@@ -286,6 +291,7 @@ public class ExceptionHandlingExample {
 
 You are tasked with implementing a class to represent a bank account. Your `BankAccount` class has a `balance` field that holds the current balance of the account. The `BankAccount` class also has two operations, `deposit` and `withdraw`, that allow deposits and withdrawals from the account.
 
+(The class is provided as stub in the `de.phl.programmingproject.exceptions` package.
 However, these operations have not yet been implemented to handle the possible exceptions that may occur when performing these operations.
 
 ### Tasks

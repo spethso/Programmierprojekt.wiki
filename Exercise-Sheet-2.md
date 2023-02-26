@@ -10,6 +10,7 @@ In this exercise, we will use the Pet Adoption Center API to manage different pe
 ### API Description
 
 The Pet Adoption Center API provides three classes to manage pets, adopters, and adoptions.
+You will find the sources in the `de.phl.programmingproject.petadoption` package.
 
 #### Pet Class
 
@@ -50,6 +51,7 @@ The `Adoption` class represents a pet adoption. It has the following operations:
 ## Exercise: Student Enrollment System
 
 In this exercise, we will create a Student Enrollment System API that will allow us to manage student enrollment in different courses.
+You will find the sources in the `de.phl.programmingproject.enrollmentsystem` package.
 
 ### Classes
 

@@ -5,6 +5,7 @@ In this exercise sheet, you will learn to read and understand the structure of s
 ## Exercise: Implementing a Basic Java Program
 
 You will implement a basic Java program to calculate the total cost of a purchase at a store to practice the Java syntax.
+The program should be in the `de.phl.programmingproject.syntax` package.
 
 ### Tasks
 
@@ -39,6 +40,7 @@ public class Purchase {
 ## Exercise: Working with a Bank Account
 
 You have been given a program that models a bank account.
+The source code is also available in the `de.phl.programmingproject.banking` package.
 
 ### Program and Example
 
