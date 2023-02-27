@@ -41,11 +41,10 @@ The `Adoption` class represents a pet adoption. It has the following operations:
 2. Create a new `Adopter` object with the name "Jane Smith", phone "555-555-5555", and email "janesmith@email.com".
 3. Print the pet's info using the `getInfo()` operation.
 4. Print the adopter's info using the `getInfo()` operation.
-5. Create a new `Adoption` object with the previously created `Pet` and `Adopter` and the current date.
+5. Adopt the pet using the `adopt()` operation and store the `Adoption`.
 6. Print the adoption info using the `getInfo()` operation.
 7. Check if the pet has been adopted using the `isAdopted()` operation and print the result.
-8. Adopt the pet using the `adopt()` operation.
-9. Check if the pet has been adopted using the `isAdopted()` operation again and print the result.
+8. Check if the pet has been adopted using the `isAdopted()` operation again and print the result.
 
 
 ## Exercise: Student Enrollment System
@@ -79,18 +78,17 @@ You will find the sources in the `de.phl.programmingproject.enrollmentsystem` pa
 1. Instantiate a new `Student` object with the following information: name: "John Doe", id: "12345".
 2. Instantiate a new `Course` object with the following information: name: "Introduction to Computer Science".
 3. Print the information of the `Student` and the `Course`.
-4. Enroll the student in the course using the `enroll()` operation.
+4. Enroll the student in the course using the `enroll()` operation and safe the created `Enrollment`.
 5. Print the information of the `Student` and the `Course` again to show that the enrollment was successful.
-6. Instantiate a new `Enrollment` object with the previously created `Student`, `Course`, and a grade of 3.5.
-7. Print the information of the `Enrollment`.
-8. Change the grade of the `Enrollment` to 4.0 using the `setGrade()` operation.
-9. Print the information of the `Enrollment` again to show the updated grade.
-10. Create another `Course` object with the following information: name: "Object-Oriented Programming".
-11. Enroll the student in the new course using the `enroll()` operation.
-12. Print the list of courses that the student is enrolled in using the `getCourses()` operation.
-13. Print the list of students that are enrolled in the first course using the `getStudents()` operation.
-14. Drop the student from the first course using the `drop()` operation.
-15. Print the list of students that are enrolled in the first course again to show that the student was dropped.
+6. Print the information of the `Enrollment`.
+7. Change the grade of the `Enrollment` to 4.0 using the `setGrade()` operation.
+8. Print the information of the `Enrollment` again to show the updated grade.
+9. Create another `Course` object with the following information: name: "Object-Oriented Programming".
+10. Enroll the student in the new course using the `enroll()` operation.
+11. Print the list of courses that the student is enrolled in using the `getCourses()` operation.
+12. Print the list of students that are enrolled in the first course using the `printEnrolledStudents()` operation.
+13. Drop the student from the first course using the `drop()` operation.
+14. Print the list of students that are enrolled in the first course again to show that the student was dropped.
 
 
 **Next Sheet**: [_Control Flow Structures_](Exercise-Sheet-3)
