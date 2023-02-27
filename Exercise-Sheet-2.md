@@ -43,9 +43,9 @@ Implement the following tasks in the `main` operation located in the `Main` clas
 2. Create a new `Adopter` object with the name "Jane Smith", phone "555-555-5555", and email "janesmith@email.com".
 3. Print the pet's info using the `getInfo()` operation.
 4. Print the adopter's info using the `getInfo()` operation.
-5. Adopt the pet using the `adopt(final Adopter adopert, final Date date)` operation and store the `Adoption`.
-6. Print the adoption info using the `getInfo()` operation.
-7. Check if the pet has been adopted using the `isAdopted()` operation and print the result.
+5. Check if the pet has been adopted using the `isAdopted()` operation and print the result.
+6. Adopt the pet using the `adopt(final Adopter adopert, final Date date)` operation and store the `Adoption`.
+7. Print the adoption info using the `getInfo()` operation.
 8. Check if the pet has been adopted using the `isAdopted()` operation again and print the result.
 
 
@@ -90,7 +90,7 @@ Implement the following tasks in the `main` operation located in the `Main` clas
 9. Create another `Course` object with the following information: name: "Object-Oriented Programming".
 10. Enroll the student in the new course using the `enroll()` operation.
 11. Print the list of courses that the student is enrolled in using the `getCourses()` operation.
-12. Print the list of students that are enrolled in the first course using the `printEnrolledStudents()` operation.
+12. Print the list of students that are enrolled in the first course using the `getStudents()` operation.
 13. Drop the student from the first course using the `drop()` operation.
 14. Print the list of students that are enrolled in the first course again to show that the student was dropped.
 
