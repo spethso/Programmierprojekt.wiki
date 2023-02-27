@@ -56,11 +56,12 @@ You will find the sources in the `de.phl.programmingproject.enrollmentsystem` pa
 
 ### Classes
 
-1. `Student`: This class should have the following attributes: name (`String`), id (`String`), and a list of enrolled courses (`List<Course>`). It should also have the following operations:
+1. `Student`: This class should have the following attributes: name (`String`), id (`String`), and a set of enrolled enrollments (`Set<Enrollment>`). It should also have the following operations:
 
     - `getInfo()`: Returns a string with the student's name and id.
     - `enroll(final Course course)`: Adds a course to the list of enrolled courses.
     - `drop(final Course course)`: Removes a course from the list of enrolled courses.
+    - `isEnrolledIn()`: Checks if the student is enrolled in a specific course.
     - `getCourses()`: Returns a list of the student's enrolled courses.
 
 2. `Course`: This class should have the following attributes: name (`String`), and a list of enrolled students (`List<Student>`). It should also have the following operations:
@@ -68,12 +69,15 @@ You will find the sources in the `de.phl.programmingproject.enrollmentsystem` pa
     - `getInfo()`: Returns a string with the course's name.
     - `enroll(final Student student)`: Adds a student to the list of enrolled students.
     - `drop(final Student student)`: Removes a student from the list of enrolled students.
+    - `isStudentEnrolled(final Student student)`: Checks if the student is enrolled in this course.
     - `getStudents()`: Returns a list of the course's enrolled students.
 
 3. `Enrollment`: This class should have the following attributes: student (`Student`), course (`Course`), and grade (`double`). It should also have the following operations:
 
     - `getInfo()`: Returns a string with the student's name, the course's name, and the grade.
     - `setGrade(final double grade)`: Sets the grade for the enrollment.
+    - `getStudent()`: Gets the enrolled student.
+    - `getCourse()`: Gets the associated course.
 
 ### Tasks
 
