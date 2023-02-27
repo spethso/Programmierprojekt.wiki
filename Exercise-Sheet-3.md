@@ -7,7 +7,7 @@ In this exercise sheet, you will practice different control flow structures.
 The package `de.phl.programmingproject.rollercoaster` includes a `Person` class and a `RollerCoaster` class. 
 The `RollerCoaster` class has a `boolean isEligibleToRide(final Person person)` operation that takes a `Person` object and checks if the person is eligible to ride the roller coaster. 
 Eligible on their own are persons which are at least 12 years old and 1.5 meters tall. 
-Persons which are at least 10 years old but 1.3 meters tall are eligible too but require an adult.
+Persons which are at least 10 years old and 1.3 meters tall are eligible too but require an adult.
 Persons younger than 10 years old or less than 1.3 meters tall are not eligible at all to ride the roller coaster.
 
 ### Tasks
@@ -33,18 +33,19 @@ We will take a look again at this example later when we learn about inheritance.
 
 ### Tasks
 
-1. Create a Java enum called `Character` that contains the following values: `MARIO`, `LUIGI`, `PEACH`, and `BOWSER`. Each value should have a String representation of the character name ("Mario", "Luigi", "Princess Peach", and "Bowser", respectively).
-2. Create a Java enum called `Ability` that contains the following values: `JUMP`, `RUN`, `FLOAT`, and `STOMP`. Each value should have a String representation of the ability name ("jump", "run", "float", and "stomp", respectively).
-3. Create a `GameCharacter` class with an attribute `character` of type `Character` and an operation `activateAbility`. 
-The `activateAbility` operation should provide an `Ability` parameter `ability` and return a message that describes the effect of the ability. 
-For example, if the character is `Character.MARIO` and `ability` is `Ability.JUMP`, the message should be "Mario jumps higher than other characters!".
-4. In the `activateAbility` operation, use a switch-case statement to determine the effect of the ability based on the provided ability argument. 
-If the argument matches the character's ability, return the appropriate message. 
-If the ability does not match the character's ability, return a message that indicates that the character does not have that ability.
-5. Create several `GameCharacter` objects with different characters and test the `activateAbility` operation with different abilities to ensure that the switch-case statement is working correctly.
+1. Create a Java enum called `Person` that contains the following values: `MARIO`, `LUIGI`, `PEACH`, and `BOWSER`. Each value should have a String representation of the persons name ("Mario", "Luigi", "Princess Peach", and "Bowser", respectively).
+2. Create a Java enum called `Ability` that contains the following values: `JUMP`, `RUN`, `FLOAT`, and `STOMP`.
+3. Create a `GameCharacter` class with an attribute `person` of type `Person` and an operation `activateAbility`.
+The `activateAbility` operation should provide an parameter `ability` of type `Ability` and return a message that describes the effect of the ability. 
+For example, if the person is `Person.MARIO` and `ability` is `Ability.JUMP`, the message should be "Mario jumps higher than other persons!".
+Also create a constructor for initializing these attributes.
+4. In the `activateAbility` operation, use a switch-expression statement to determine the effect of the ability based on the provided ability argument. 
+If the argument matches the person's ability, return the appropriate message. 
+If the ability does not match the person's ability, return a message that indicates that the person does not have that ability.
+5. Create several `GameCharacter` objects with different persons and test the `activateAbility` operation with different abilities to ensure that the switch-case statement is working correctly.
 6. Re-implement the `activateAbility` logic in an `activateAbilityWithIf` operation using if-else statements. Discuss the pros and cons of both implementations.
-7. Add a new character and ability and adapt both operations. 
-Discuss how well the programm performs with regard to maintance when adding new characters?
+7. Add a new `Person` and `Ability` and adapt both operations. 
+Discuss how well the programm performs with regard to maintance when adding new person?
 
 
 ## Exercise: Prime Number Sum
@@ -70,7 +71,7 @@ Implement the program in the `MathHelper` package.
 
 1. Implement the `calculateSumOfDigits` operation to calculate the sum of the digits of the number `867194` using a while loop.
 2. Print the sum of the digits calculated by the `calculateSumOfDigits` operation to the console.
-3. Implement an operation `Set<Integer> calculateReverseSumOfDigits(final int number)` which reverse engineers the potential numbers which `number` is the sum of the digits for and returns them as a set.
+3. Implement an operation `Set<Integer> calculateReverseSumOfDigits(final int number)` which reverse engineers the potential numbers which `number` is the sum of the digits for and returns them as a set. You only have to consider the numbers up to 10000.
 
 
 ## Exercise: Number Guesser
@@ -122,9 +123,11 @@ Your task is to analyze the code and identify the correct output of the program.
 
 ### Tasks
 
-1. Identify the correct output of the program.
+1. Identify the current output of the program.
 2. Explain the control flow of the program and the exceptions that may be thrown.
 3. Identify the try-catch blocks in the code and explain what they do.
+4. How would you repair the program?
+5. Identify the now correct output of the program.
 
 
 ```java
@@ -234,7 +237,7 @@ class CookingException extends Exception {
 ## Exercise: Exception Handling
 
 You are given a Java program with complex nested control flow using branching, throwing of exceptions, and try-catch statements. 
-Your task is to identify the correct output of the program.
+Your task is to identify the output of the program.
 
 ### Code
 
@@ -296,21 +299,15 @@ However, these operations have not yet been implemented to handle the possible e
 
 ### Tasks
 
-1. Implement the `BankAccount` class with the following requirements:
-   - The class should have a `balance` field that holds the current balance of the account.
-   - The class should have a `deposit` operation that takes a `double` argument representing the amount to be deposited, and adds it to the `balance` field. If the amount to be deposited is negative, the operation should throw an `IllegalArgumentException` with the message "Amount to deposit must be positive".
-   - The class should have a `withdraw` operation that takes a `double` argument representing the amount to be withdrawn, and subtracts it from the `balance` field. If the amount to be withdrawn is negative, the operation should throw an `IllegalArgumentException` with the message "Amount to withdraw must be positive". If the amount to be withdrawn is greater than the current balance, the operation should throw an `InsufficientFundsException` with the message "Insufficient funds for withdrawal".
+1. Update the `BankAccount` class with the following requirements:
+   - Modify the `deposit` operation: If the amount to be deposited is negative, the operation should throw an `IllegalArgumentException` with the message "Amount to deposit must be positive".
+   - Modify the `withdraw` operation: If the amount to be withdrawn is negative, the operation should throw an `IllegalArgumentException` with the message "Amount to withdraw must be positive". If the amount to be withdrawn is greater than the current balance, the operation should throw an `InsufficientFundsException` with the message "Insufficient funds for withdrawal". Implement your own `InsufficientFundsException` class.
 2. Create a new instance of the `BankAccount` class with a balance of 1000.0.
 3. Call the `deposit` operation with an amount of -500.0 and handle the `IllegalArgumentException` that is thrown by printing the error message to the console.
 4. Call the `deposit` operation with an amount of 500.0 and print the updated balance to the console.
 5. Call the `withdraw` operation with an amount of -200.0 and handle the `IllegalArgumentException` that is thrown by printing the error message to the console.
 6. Call the `withdraw` operation with an amount of 2000.0 and handle the `InsufficientFundsException` that is thrown by printing the error message to the console.
 7. Call the `withdraw` operation with an amount of 500.0 and print the updated balance to the console.
-
-### Notes
-
-- You should implement your own `InsufficientFundsException` class for task 1.
-- The `withdraw` operation should not allow the balance to go negative, so if the amount to be withdrawn is greater than the current balance, the operation should not modify the balance field and instead throw an `InsufficientFundsException`.
 
 
 
