@@ -37,6 +37,8 @@ The `Adoption` class represents a pet adoption. It has the following operations:
 
 ### Tasks
 
+Implement the following tasks in the `main` operation located in the `Main` class.
+
 1. Create a new `Pet` object with the name "Buddy", age 3, and breed "Labrador Retriever".
 2. Create a new `Adopter` object with the name "Jane Smith", phone "555-555-5555", and email "janesmith@email.com".
 3. Print the pet's info using the `getInfo()` operation.
@@ -74,6 +76,8 @@ You will find the sources in the `de.phl.programmingproject.enrollmentsystem` pa
     - `setGrade(final double grade)`: Sets the grade for the enrollment.
 
 ### Tasks
+
+Implement the following tasks in the `main` operation located in the `Main` class.
 
 1. Instantiate a new `Student` object with the following information: name: "John Doe", id: "12345".
 2. Instantiate a new `Course` object with the following information: name: "Introduction to Computer Science".
