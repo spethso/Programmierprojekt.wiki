@@ -19,7 +19,7 @@ The `Pet` class represents a pet in the adoption center. It has the following op
 - `Pet(final String name, final int age, final String breed)`: A constructor to create a new Pet object with the given name, age, and breed.
 - `String getInfo()`: Returns a string with the pet's name, age, and breed.
 - `boolean isAdopted()`: Returns a boolean indicating if the pet has been adopted or not.
-- `void adopt()`: Changes the pet's adoption status to true.
+- `Adoption adopt(final Adopter adopter, final Date date)`: Changes the pet's adoption status to true and creates a new adoption for a given adopter and date.
 
 #### Adopter Class
 
@@ -43,7 +43,7 @@ Implement the following tasks in the `main` operation located in the `Main` clas
 2. Create a new `Adopter` object with the name "Jane Smith", phone "555-555-5555", and email "janesmith@email.com".
 3. Print the pet's info using the `getInfo()` operation.
 4. Print the adopter's info using the `getInfo()` operation.
-5. Adopt the pet using the `adopt()` operation and store the `Adoption`.
+5. Adopt the pet using the `adopt(final Adopter adopert, final Date date)` operation and store the `Adoption`.
 6. Print the adoption info using the `getInfo()` operation.
 7. Check if the pet has been adopted using the `isAdopted()` operation and print the result.
 8. Check if the pet has been adopted using the `isAdopted()` operation again and print the result.

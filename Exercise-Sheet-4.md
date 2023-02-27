@@ -13,7 +13,7 @@ The restaurant needs at least one employee as its owner.
 
 ### API
 
-The API is located in the `com.example.api` package and contains the following classes and operations.
+The API is located in the `de.phl.programmingproject.restaurant` package and contains the following classes and operations.
 
 - `Restaurant`
     - `Restaurant(final Employee owner)` - Creates a new restaurant with the specified owner.
@@ -46,7 +46,7 @@ Your task is to implement a program that uses this API to solve a few tasks.
 
 ### API
 
-The API is contained in a class called `Library` and is located in the `com.example.api` package. The API provides the following operations:
+The API is contained in a class called `Library` and is located in the `de.phl.programmingproject.library` package. The API provides the following operations:
 
 - `Library(final Set<Book> books)` - Creates a new library with the given books.
 - `Set<Book> searchAvailableBooks(final String searchTerm)` - Searches for books based on a given search term and returns a set of matching books.
@@ -97,7 +97,7 @@ A `CandyFactory` can produce candies.
 
 ### API
 
-The API is located in the `com.example.api` package and contains the following classes and operations.
+The API is located in the `de.phl.programmingproject.candyproduction` package and contains the following classes and operations.
 
 - `Candy`
     - `Candy(final SugarMix sugarMix)` - Creates a new candy with the specified sugar mix.
