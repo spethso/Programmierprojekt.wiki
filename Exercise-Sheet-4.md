@@ -51,7 +51,7 @@ Your task is to implement a program that uses this API to solve a few tasks.
 
 The API is contained in a class called `Library` and is located in the `de.phl.programmingproject.library` package. The API provides the following operations:
 
-- `Library(final Set<Book> books)` - Creates a new library with the given books.
+- `Library(final Collection<Book> books)` - Creates a new library with the given books.
 - `Set<Book> searchAvailableBooks(final String searchTerm)` - Searches for books based on a given search term and returns a set of matching books.
 The search term can be either a part of a book title or an author's name.
 The search term must not be `null` or empty.
