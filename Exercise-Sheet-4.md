@@ -77,7 +77,7 @@ The `Visitor` class represents a visitor in the library and should have the foll
 ### Tasks
 
 1. Implement the `main` operation of a class called `LibraryDay`. Create the Library `lib` and provide three books. 
-Then, create the visitors Paula, and Simon and register them at the library. 
+Then, create the visitors Paula, and Simon by registering them at the library. 
 Paula and Simon should lend one different book each. 
 Then, Paula returns her lent book.
 2. Implement the `returnBook` operation.
