@@ -9,7 +9,7 @@ In this exercise sheet, you will learn to read and understand given APIs and use
 In this exercise, you will create a program that simulates a restaurant. 
 The restaurant has employees and orders. 
 Each employee has a queue of orders to process and new orders can be placed to the least busy employee. 
-The restaurant needs at least one employee as its owner.
+The restaurant needs exactly one employee as its owner.
 
 ### API
 
@@ -21,18 +21,21 @@ The API is located in the `de.phl.programmingproject.restaurant` package and con
     - `void placeOrder(final Order order)` - Places a new order for the least busy employee.
     - `void process()` - Processes all orders.
 - `Employee`
+    - `void assignOrder(final Order order)` - Assigns a new order to the employee.
+    - `int currentOrdersCount()` - Returns the amount of orders assigned to the employee.
     - `Queue<Order> getOrders()` - Returns the list of orders assigned to the employee.
     - `void processOrders()` - Processes all orders. If the employee has no orders, nothing happens.
 - `Order`
     - `Order(final String name)` - Creates a new order with the specified name.
     - `String getName()` - Returns the name of the order.
+    - `void handle()` - Prints the order name to mark it as processed.
 
 ### Tasks
 
 1. Implement the `main` operation of the class `RestaurantOrders` to manually create a restaurant with an owner and one employee. 
 Then, place ten orders and let them processed. The `orderNames` list contains the names for all orders.
-2. Implement the restaurant's `placeOrder` operation. Pay attention to defensive programming.
-3. Implement the `processOrders` operation of the `Employee` class.
+2. Implement the restaurant's `placeOrder` operation and the employee's `assignOrder` operation. Pay attention to defensive programming.
+3. Implement the `processOrders` operation of the `Employee` class. An order is processes by calling its `handle` operation and removing it from the employee's collection.
 4. Discuss which Java Collection fits most to store the orders and argue why. Does the same apply to the employees?
 
 
