@@ -107,6 +107,7 @@ The API is located in the `de.phl.programmingproject.candyproduction` package an
     - `Candy(final SugarMix sugarMix, final JuicyCore juicyCore)` - Creates a new candy with the specified sugar mix and juicy core.
     - `SugarMix getSugarMix()` - Returns the sugar mix of the candy.
     - `JuicyCore getJuicyCore()` - Returns the juicy core of the candy. Throws a NoSuchElementException if the candy has no juicy core.
+    - `boolean hasJuicyCore()` - Returns true if the candy has a juicy core, else false.
 - `SugarMix`
     - `SugarMix(final Set<String> flavors)` - Creates a new sugar mix with the specified flavors.
     - `Set<String> getFlavors()` - Returns the flavors of the sugar mix.
