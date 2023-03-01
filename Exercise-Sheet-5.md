@@ -59,6 +59,7 @@ The `BankAccount` class has the following operations:
 1. Create a new operation in the `BankAccount` class called `transferTo(final BankAccount otherAccount, final double amount)` that transfers the specified amount from the current bank account to the other bank account. For example, if the current bank account has a balance of $100 and the other bank account has a balance of $50, and the transfer amount is $25, the new balances should be $75 for the current bank account and $75 for the other bank account.
 2. Create a new operation in the `BankAccount` class called `addInterest(final double rate)` that adds interest to the bank account based on the specified interest rate. For example, if the current balance is $100 and the interest rate is 5%, the new balance should be $105.
 3. Create a new operation in the `BankAccount` class called `getNetBalance()` that returns the balance of the bank account after subtracting any negative balances due to overdrafts. For example, if the balance of the bank account is -50, the `getNetBalance()` operation should return 0.
+Change the implementation of `BankAccount` so that `balance` can be negative.
 
 
 After completing the above tasks, create an instance of the `BankAccount` class in your `main()` operation and test out the various operations you have created.
@@ -113,7 +114,7 @@ The `MenuItem` class has the following operations:
 3. Add a new operation to the `Table` class called `getOccupancyPercentage()` that returns the percentage of time the table has been occupied (i.e., the ratio of time the table has been occupied to the total time the restaurant has been open). You can assume that the restaurant is open 12 hours per day.
 4. Add a new operation to the `MenuItem` class called `isVegetarian()` that returns `true` if the menu item is vegetarian (i.e., if its description includes the word "vegetarian") and `false` otherwise.
 
-After completing the above tasks, create an instance of the `Restaurant` class in your `main()` operation and test out the various operations you have created.
+After completing the above tasks, create an instances of classes in your `main()` operation and test out the various operations you have created.
 
 Note: You should not need to create any new classes for this exercise. Instead, you will be adding new operations to the existing classes.
 
