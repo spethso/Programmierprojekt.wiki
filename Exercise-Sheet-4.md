@@ -132,4 +132,4 @@ Discuss with your partner what a good API description should contain.
 Try to remember which information you were lacking to in the APIs stated above.
 
 
-**Next Sheet**: [_Identify errors and classify them into error classes (e.g., static dynamic errors)_](Exercise-Sheet-5)
+**Next Sheet**: [_Writing own operations in given Java classes_](Exercise-Sheet-5)

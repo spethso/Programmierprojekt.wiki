@@ -119,4 +119,4 @@ Note: You should not need to create any new classes for this exercise. Instead, 
 
 
 
-**Next Sheet**: [_Writing own operations in given Java classes_](Exercise-Sheet-7)
+**Next Sheet**: [_Writing own Java classes_](Exercise-Sheet-6)

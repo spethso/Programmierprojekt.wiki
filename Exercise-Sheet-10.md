@@ -1,102 +1,125 @@
-# Excercise Sheet: Lambdas and Java Streams API
+# Excercise Sheet: Testing with JUnit
 
-In this exercise sheet, you will learn to use Lambdas and Java Streams APIs to solve various exercises. 
+In this exercise sheet, you will learn to test source code with JUnit to solve various exercises. 
 
-## Exercise: Filtering and Mapping with Lambdas and Streams 1
+## Exercise: Testing an Email Address Validator with JUnit
 
-### Requirements
+In this exercise, you will write a JUnit test suite for a Java class named `EmailAddressValidator`, which provides an operation to validate an email address.
 
-1. Your solution should be implemented in a single Java file.
+1. Create a new Java project in your favorite IDE, and create a new Java file named `EmailAddressValidator.java`.
 
-2. Use appropriate variable names, and follow the clean code principles.
+2. In the `EmailAddressValidator` class, implement the email address validation logic as per the following requirements:
 
-3. Your solution should not contain any hardcoded values.
+- An email address must contain a single "@" character.
+- The "@" character cannot be the first or last character in the email address.
+- The email address must have a valid top-level domain (e.g., ".com", ".edu", ".org").
+- The email address cannot contain any spaces.
 
-4. You are not allowed to modify the original lists of integers and strings.
+3. Create a new Java file named `EmailAddressValidatorTest.java`, and write test cases for the `validate` operation in the `EmailAddressValidator` class. You should include test cases that cover the following scenarios:
 
-5. You should define and use appropriate lambdas to achieve the desired output.
+- Valid email addresses that meet all of the validation requirements.
+- Invalid email addresses that fail one or more of the validation requirements, such as email addresses with multiple "@" characters, or email addresses with invalid top-level domains.
+- Edge cases, such as email addresses with only one character, or email addresses with the longest possible length.
 
-### Tasks
+4. Run the JUnit test suite, and ensure that all tests pass.
 
-You have a list of integers, a list of strings, and you want to perform some operations on them using lambdas and streams. Your task is to write a Java program that does the following:
+5. Add more test cases to the `EmailAddressValidatorTest` class to cover additional edge cases and scenarios that you think may not have been covered in step 3.
 
-1. Create a list of integers with the following values: 2, 15, 24, 29, 36, 44, 52, 61, 68, 80.
+6. Refactor the `validate` operation in the `EmailAddressValidator` class to improve its performance, and ensure that all of the tests still pass.
 
-2. Use a lambda expression to filter out all even numbers from the list.
+Make sure that your test cases are well-organized, easy to read, and cover all possible scenarios for the `validate` operation in the `EmailAddressValidator` class.
 
-3. Use a lambda expression to map each odd number in the list to its square.
+## Exercise: Testing an ArrayUtilities with JUnit
 
-4. Use a stream to print out the resulting list of odd squares.
+Suppose you are tasked with writing a class named `ArrayUtilities` that contains various utility operations for working with arrays. Your task is to write a JUnit test suite that thoroughly tests all of the operations in this class.
 
-5. Create a new list of integers with the following values: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.
+1. Create a new Java project in your favorite IDE, and create a new Java file named `ArrayUtilities.java` with the following code:
 
-6. Use a lambda expression to filter out all numbers less than or equal to 50 from the list.
+```java
+public class ArrayUtilities {
+    public static int[] reverse(int[] arr) {
+        int[] result = new int[arr.length];
+        for (int i = 0; i < arr.length; i++) {
+            result[i] = arr[arr.length - i - 1];
+        }
+        return result;
+    }
 
-7. Use a lambda expression to map each number in the list to its square.
+    public static int sum(int[] arr) {
+        int sum = 0;
+        for (int i = 0; i < arr.length; i++) {
+            sum += arr[i];
+        }
+        return sum;
+    }
 
-8. Use a stream to print out the resulting list of squares.
-
-9. Create a new list of strings with the following values: "apple", "banana", "cherry", "date", "elderberry".
-
-10. Use a lambda expression to filter out all strings that start with the letter "c" from the list.
-
-11. Use a lambda expression to map each string in the list to its length.
-
-12. Use a stream to print out the resulting list of string lengths.
-
-## Exercise: Filtering and Mapping with Lambdas and Streams 2
-
-### Requirements
-
-1. Your solution should be implemented in a single Java file.
-
-2. Use appropriate variable names, and follow the clean code principles.
-
-3. Your solution should not contain any hardcoded values.
-
-4. You are not allowed to modify the original list of products.
-
-5. You should define and use appropriate lambdas to achieve the desired output.
-
-6. Use the appropriate operations in the Java Streams API to achieve the desired output.
-
-### Tasks
-
-You have a list of `Product` objects with their names, prices, and categories, and you want to perform some operations on them using lambdas and streams. Your task is to write a Java program that does the following:
-
-1. Create a list of `Product` objects with the following values:
-
-```
-[
-{ name: "Apple", price: 1.20, category: "Fruit" },
-{ name: "Banana", price: 0.80, category: "Fruit" },
-{ name: "Orange", price: 1.00, category: "Fruit" },
-{ name: "Carrot", price: 0.50, category: "Vegetable" },
-{ name: "Broccoli", price: 1.80, category: "Vegetable" },
-{ name: "Chicken", price: 3.50, category: "Meat" },
-{ name: "Beef", price: 5.20, category: "Meat" },
-{ name: "Salmon", price: 6.30, category: "Fish" },
-{ name: "Tuna", price: 4.80, category: "Fish" },
-{ name: "Milk", price: 2.00, category: "Dairy" },
-{ name: "Cheese", price: 3.40, category: "Dairy" },
-{ name: "Yogurt", price: 1.50, category: "Dairy" },
-]
+    public static boolean contains(int[] arr, int value) {
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i] == value) {
+                return true;
+            }
+        }
+        return false;
+    }
+}
 ```
 
-2. Use a lambda expression to filter out all products with a price less than 2.00.
+2. Create a new Java file named `ArrayUtilitiesTest.java` and write test cases for the following operations in the `ArrayUtilities` class:
 
-3. Use a lambda expression to map each product in the list to a string containing the name and category separated by a colon.
+```java
+import org.junit.Test;
+import static org.junit.Assert.*;
 
-4. Use a stream to print out the resulting list of product strings.
+public class ArrayUtilitiesTest {
+    @Test
+    public void testReverse() {
+        int[] arr = {1, 2, 3, 4, 5};
+        int[] expected = {5, 4, 3, 2, 1};
+        int[] result = ArrayUtilities.reverse(arr);
+        assertArrayEquals(expected, result);
+    }
 
-5. Use a lambda expression to filter out all products that are not in the "Meat" category.
+    @Test
+    public void testSum() {
+        int[] arr = {1, 2, 3, 4, 5};
+        int expected = 15;
+        int result = ArrayUtilities.sum(arr);
+        assertEquals(expected, result);
+    }
 
-6. Use a lambda expression to map each meat product in the list to a string containing the name and price separated by a colon.
+    @Test
+    public void testContains() {
+        int[] arr = {1, 2, 3, 4, 5};
+        int value = 3;
+        boolean expected = true;
+        boolean result = ArrayUtilities.contains(arr, value);
+        assertEquals(expected, result);
+    }
+}
+```
 
-7. Use a stream to print out the resulting list of meat product strings.
+3. Run the JUnit test suite, and ensure that all tests pass.
 
-8. Use a lambda expression to filter out all products that are not in the "Dairy" category and have a price greater than or equal to 2.00.
+4. Add more test cases to the `ArrayUtilitiesTest` class to test the remaining operations in the `ArrayUtilities` class:
 
-9. Use a lambda expression to map each dairy product in the list to a string containing the name and price separated by a colon.
+  * A test case for the reverse operation that tests an empty array.
 
-10. Use a stream to print out the resulting list of dairy product strings.
+  * A test case for the reverse operation that tests an array with a single element.
+
+  * A test case for the sum operation that tests an empty array.
+
+  * A test case for the contains operation that tests an array that does not contain the specified value.
+
+  * A test case for the contains operation that tests an empty array.
+
+  * A test case for the contains operation that tests an array with a single element.
+
+5. Add more test cases to the `ArrayUtilitiesTest` class to test edge cases and corner cases for the operations.
+
+  * A test case for the reverse operation that tests an array with an odd number of elements.
+
+  * A test case for the reverse operation that tests an array with an even number of elements.
+
+  * A test case for the sum operation that tests an array with negative numbers.
+
+  **Next Sheet**: [_Identify errors and classify them into error classes (e.g., static dynamic errors)_](Exercise-Sheet-11)

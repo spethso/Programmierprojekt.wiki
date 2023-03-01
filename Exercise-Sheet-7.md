@@ -201,3 +201,5 @@ To test your implementation, write a class `Main` that does the following:
 4. Calls the `contains` operation to check if a specific item is in the cart and prints the result.
 5. Calls the `removeItem` operation to remove a specific item from the cart.
 6. Calls the `getCartItems` operation to get a list of all the items in the cart and prints the result.
+
+**Next Sheet**: [Modelling (e.g., UML class diagram)_](Exercise-Sheet-8)
