@@ -72,13 +72,13 @@ In this exercise, we will be working with a Java program that simulates a restau
 
 The `Restaurant` class has the following attributes:
 
-- `tables`: an array of `Table` objects representing the tables in the restaurant
-- `menuItems`: an array of `MenuItem` objects representing the items on the restaurant's menu
+- `tables`: a list of `Table` objects representing the tables in the restaurant
+- `menuItems`: a list of `MenuItem` objects representing the items on the restaurant's menu
 
 The `Restaurant` class has the following operations:
 
-- `getTables()`: returns the `tables` array
-- `getMenuItems()`: returns the `menuItems` array
+- `getTables()`: returns the `tables` list
+- `getMenuItems()`: returns the `menuItems` list
 - `findTable(final int tableNumber)`: returns the `Table` object with the specified table number, or `null` if no such table exists
 - `findMenuItem(final String itemName)`: returns the `MenuItem` object with the specified item name, or `null` if no such item exists
 
