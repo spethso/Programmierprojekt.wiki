@@ -49,6 +49,36 @@ You are tasked with designing a social media platform where users can create pro
     * calls the `getMostFollowedUsers` method and prints out the result
     * calls the `getMostActiveUsers` method and prints out the result.
 
+## Exercise: Car Rental System
+
+You are tasked with implementing a car rental system for a small car rental company. The system should allow customers to rent and return cars, as well as keep track of which cars are available for rent.
+
+### Tasks
+
+1. Define a `Car` class with the following attributes:
+  - `make` (final string): the make of the car (e.g., "Toyota", "Honda", "Ford")
+  - `model` (final string): the model of the car (e.g., "Camry", "Accord", "Focus")
+  - `year` (final int): the year the car was made
+  - `rented` (boolean): whether the car is currently rented or not (initially set to `false`)
+  
+2. Define a `Customer` class with the following attributes:
+  - `name` (final string): the name of the customer
+  - `rentedCar` (Optional<Car>): the car that the customer has currently rented (initially set to `Optional.empty()`)
+  
+3. Define a `CarRentalSystem` class with the following methods:
+  - `addCar(final Car car)`: adds a new car to the system
+  - `rentCar(final Car car, final Customer customer)`: rents the specified car to the specified customer (if the car is available for rent)
+  - `returnCar(final Car car)`: returns the specified car (sets the car's `rented` attribute to `false` and sets the customer's `rentedCar` attribute to `Optional.empty()`)
+  - `getAvailableCars()`: returns a list of all available cars (i.e., cars with `rented` set to `false`)
+  - `getRentedCars()`: returns a list of all rented cars (i.e., cars with `rented` set to `true`)
+  
+4. In the `main` method:
+  - Create a new `CarRentalSystem` object
+  - Add some cars to the system
+  - Create some customers and have them rent and return cars using the `CarRentalSystem` methods
+  - Print out the available and rented cars after each rental and return to ensure that the system is working correctly.
+
+
 
 
 **Next Sheet**: [_Object-oriented programming_](Exercise-Sheet-7)
