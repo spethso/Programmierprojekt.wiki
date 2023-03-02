@@ -66,7 +66,7 @@ After completing the above tasks, create an instance of the `BankAccount` class 
 
 ## Exercise: A Restaurant's Tale
 
-In this exercise, we will be working with a Java program that simulates a restaurant. The program includes a `Restaurant` class, a `Table` class, and a `MenuItem` class.
+In this exercise, we will be working with a Java program that simulates a restaurant. The program includes a `Restaurant` class, a `Table` class, a `MenuItem` class, and a `Order` class.
 
 ### Background Information
 
@@ -87,6 +87,7 @@ The `Table` class has the following attributes:
 - `tableNumber`: an integer representing the table number
 - `seats`: an integer representing the number of seats at the table
 - `occupied`: a boolean representing whether the table is currently occupied
+- `orders`: a list of all orderes that have been placed at the table
 
 The `Table` class has the following operations:
 
@@ -94,6 +95,8 @@ The `Table` class has the following operations:
 - `getSeats()`: returns the `seats`
 - `isOccupied()`: returns the `occupied`
 - `setOccupied(final boolean isOccupied)`: sets the `occupied` attribute to the specified value
+- `getOrders()`: returns the `orders`
+- `placeOrder(final MenuItem menuItem, final int amount)`: creates an order which orders the menu item amount of times
 
 The `MenuItem` class has the following attributes:
 
@@ -107,12 +110,23 @@ The `MenuItem` class has the following operations:
 - `getDescription()`: returns the `description`
 - `getPrice()`: returns the `price`
 
+The `Order` class has the following attributes:
+
+- `menuItem`: the menu item which is ordered
+- `amount`: how often the menu item is ordered
+
+The `Order` class has the following operations:
+
+- `getMenuItem`: return the `menuItem`
+- `getAmount`: return the `amount`
+
 ### Tasks
 
 1. Add a new operation to the `Restaurant` class called `findUnoccupiedTable(final int partySize)` that finds an unoccupied table with enough seats for the specified party size, or `null` if no such table exists.
 2. Add a new operation to the `Restaurant` class called `getTotalRevenue()` that returns the total revenue earned by the restaurant from all orders.
-3. Add a new operation to the `Table` class called `getOccupancyPercentage()` that returns the percentage of time the table has been occupied (i.e., the ratio of time the table has been occupied to the total time the restaurant has been open). You can assume that the restaurant is open 12 hours per day.
-4. Add a new operation to the `MenuItem` class called `isVegetarian()` that returns `true` if the menu item is vegetarian (i.e., if its description includes the word "vegetarian") and `false` otherwise.
+3. Add a new operation to the `Restaurant` class called `getTableOccupyPercentage()` that returns the percentage (as double, `[0,1]`) of tables that are currently occupied.
+4. Add a new operation to the `Restaurant` class called `getSeatsOccupyPercentage()` that returns the percentage (as double, `[0,1]`) of seats that are currently occupied. You can assume that if a table is occupied, all its seats are occupied.
+5. Add a new operation to the `MenuItem` class called `isVegetarian()` that returns `true` if the menu item is vegetarian (i.e., if its description includes the word "vegetarian") and `false` otherwise.
 
 After completing the above tasks, create an instances of classes in your `main()` operation and test out the various operations you have created.
 
