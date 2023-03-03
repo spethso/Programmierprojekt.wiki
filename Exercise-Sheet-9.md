@@ -30,19 +30,17 @@ You have a list of integers, a list of strings, and you want to perform some ope
 
 5. Create a new list of integers with the following values: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.
 
-6. Use a lambda expression to filter out all numbers less than or equal to 50 from the list.
+6. Use a stream and lambda expression to check whether all values are divisable by 10 and print out the result. 
 
-7. Use a lambda expression to map each number in the list to its square.
+7. Add an odd number to the second list and repeat task 6.
 
-8. Use a stream to print out the resulting list of squares.
+8. Create a new list of strings with the following values: "apple", "banana", "cherry", "date", "elderberry".
 
-9. Create a new list of strings with the following values: "apple", "banana", "cherry", "date", "elderberry".
+9. Use a lambda expression to filter out all strings that start with the letter "c" from the list.
 
-10. Use a lambda expression to filter out all strings that start with the letter "c" from the list.
+10. Use a lambda expression to map each string in the list to its length.
 
-11. Use a lambda expression to map each string in the list to its length.
-
-12. Use a stream to print out the resulting list of string lengths.
+11. Use a stream to print out the resulting list of string lengths.
 
 ## Exercise: Filtering and Mapping with Lambdas and Streams 2
 
@@ -83,22 +81,14 @@ You have a list of `Product` objects with their names, prices, and categories, a
 ]
 ```
 
-2. Use a lambda expression to filter out all products with a price less than 2.00.
+2. Create a stream and use a lambda expression to filter out all products with a price less than 2.00.
 
 3. Use a lambda expression to map each product in the list to a string containing the name and category separated by a colon.
 
 4. Use a stream to print out the resulting list of product strings.
 
-5. Use a lambda expression to filter out all products that are not in the "Meat" category.
+5. Create a new stream and use a lambda expression to filter out all products that are not in the "Dairy" category and have a price greater than or equal to 2.00.
 
-6. Use a lambda expression to map each meat product in the list to a string containing the name and price separated by a colon.
+6. Count the products.
 
-7. Use a stream to print out the resulting list of meat product strings.
-
-8. Use a lambda expression to filter out all products that are not in the "Dairy" category and have a price greater than or equal to 2.00.
-
-9. Use a lambda expression to map each dairy product in the list to a string containing the name and price separated by a colon.
-
-10. Use a stream to print out the resulting list of dairy product strings.
-
-**Next Sheet**: [Testing with jUnit_](Exercise-Sheet-10)
+**Next Sheet**: [_Testing with jUnit_](Exercise-Sheet-10)
