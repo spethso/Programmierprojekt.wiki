@@ -20,34 +20,34 @@ You are tasked with designing a social media platform where users can create pro
     * `author` (User) - the user who authored the post
     * `timestamp` (Date) - the time the post was created
     
-3. Add a method to the `User` class called `createPost(final String text)` that creates a new `Post` object and adds it to the list of posts for the user.
+3. Add a operation to the `User` class called `createPost(final String text)` that creates a new `Post` object and adds it to the list of posts for the user.
 
-4. Add a method to the `User` class called `follow(final User user)` that adds the specified user to the list of users being followed by this user.
+4. Add a operation to the `User` class called `follow(final User user)` that adds the specified user to the list of users being followed by this user.
 
-5. Add a method to the `User` class called `getTimeline()` that returns a list of all the posts authored by users that this user is following, sorted by timestamp.
+5. Add a operation to the `User` class called `getTimeline()` that returns a list of all the posts authored by users that this user is following, sorted by timestamp.
 
 6. Create a `SocialMediaPlatform` class with the following properties:
     * `users` (List of User) - a list of all the users on the platform
     * `posts` (List of Post) - a list of all the posts on the platform
     
-7. Add a method to the `SocialMediaPlatform` class called `createUser(final String username)` that creates a new `User` object with the specified username, assigns it a unique `id`, and adds it to the list of users on the platform.
+7. Add a operation to the `SocialMediaPlatform` class called `createUser(final String username)` that creates a new `User` object with the specified username, assigns it a unique `id`, and adds it to the list of users on the platform.
 
-8. Add a method to the `SocialMediaPlatform` class called `getPostById(final int id)` that returns the `Post` object with the specified id, or throws a `NoSuchElementException` if no such post exists.
+8. Add a operation to the `SocialMediaPlatform` class called `getPostById(final int id)` that returns the `Post` object with the specified id, or throws a `NoSuchElementException` if no such post exists.
 
-9. Add a method to the `SocialMediaPlatform` class called `getUserById(final int id)` that returns the `User` object with the specified id, or throws a `NoSuchElementException` if no such user exists.
+9. Add a operation to the `SocialMediaPlatform` class called `getUserById(final int id)` that returns the `User` object with the specified id, or throws a `NoSuchElementException` if no such user exists.
 
-10. Add a method to the `SocialMediaPlatform` class called `getMostFollowedUsers()` that returns a list of the top 10 users with the most followers, sorted by number of followers.
+10. Add a operation to the `SocialMediaPlatform` class called `getMostFollowedUsers()` that returns a list of the top 10 users with the most followers, sorted by number of followers.
 
-11. Add a method to the `SocialMediaPlatform` class called `getMostActiveUsers()` that returns a list of the top 10 users with the most posts, sorted by number of posts.
+11. Add a operation to the `SocialMediaPlatform` class called `getMostActiveUsers()` that returns a list of the top 10 users with the most posts, sorted by number of posts.
 
-12. Create a `Main` class with a `main` method that:
+12. Implement the `main` operation located in the `Main` class:
     * creates a new `SocialMediaPlatform` object
     * creates at least 5 `User` objects and adds them to the platform
     * has each user create at least 3 posts
     * has each user follow at least 2 other users
-    * calls the `getTimeline` method for each user and prints out the result
-    * calls the `getMostFollowedUsers` method and prints out the result
-    * calls the `getMostActiveUsers` method and prints out the result.
+    * calls the `getTimeline` operation for each user and prints out the result
+    * calls the `getMostFollowedUsers` operation and prints out the result
+    * calls the `getMostActiveUsers` operation and prints out the result.
 
 ## Exercise: Car Rental System
 
@@ -56,26 +56,26 @@ You are tasked with implementing a car rental system for a small car rental comp
 ### Tasks
 
 1. Define a `Car` class with the following attributes:
-  - `make` (final string): the make of the car (e.g., "Toyota", "Honda", "Ford")
-  - `model` (final string): the model of the car (e.g., "Camry", "Accord", "Focus")
-  - `year` (final int): the year the car was made
+  - `make` (String): the make of the car (e.g., "Toyota", "Honda", "Ford")
+  - `model` (String): the model of the car (e.g., "Camry", "Accord", "Focus")
+  - `year` (int): the year the car was made
   - `rented` (boolean): whether the car is currently rented or not (initially set to `false`)
   
 2. Define a `Customer` class with the following attributes:
-  - `name` (final string): the name of the customer
+  - `name` (String): the name of the customer
   - `rentedCar` (Optional<Car>): the car that the customer has currently rented (initially set to `Optional.empty()`)
   
-3. Define a `CarRentalSystem` class with the following methods:
+3. Define a `CarRentalSystem` class with the following operations:
   - `addCar(final Car car)`: adds a new car to the system
   - `rentCar(final Car car, final Customer customer)`: rents the specified car to the specified customer (if the car is available for rent)
   - `returnCar(final Car car)`: returns the specified car (sets the car's `rented` attribute to `false` and sets the customer's `rentedCar` attribute to `Optional.empty()`)
   - `getAvailableCars()`: returns a list of all available cars (i.e., cars with `rented` set to `false`)
   - `getRentedCars()`: returns a list of all rented cars (i.e., cars with `rented` set to `true`)
   
-4. In the `main` method:
+4. Implement the `main` operation located in the `Main` class:
   - Create a new `CarRentalSystem` object
   - Add some cars to the system
-  - Create some customers and have them rent and return cars using the `CarRentalSystem` methods
+  - Create some customers and have them rent and return cars using the `CarRentalSystem` operations
   - Print out the available and rented cars after each rental and return to ensure that the system is working correctly.
 
 
