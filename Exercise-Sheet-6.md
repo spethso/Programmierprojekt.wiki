@@ -71,8 +71,10 @@ You are tasked with implementing a car rental system for a small car rental comp
   - `returnCar(final Customer customer)`: returns the car rented by the given customer (i.e., sets the car's `rented` attribute to `false` and sets the customer's `rentedCar` attribute to `Optional.empty()`)
   - `getAvailableCars()`: returns a list of all available cars (i.e., cars with `rented` set to `false`)
   - `getRentedCars()`: returns a list of all rented cars (i.e., cars with `rented` set to `true`)
+
+4. Implement a `String toString()` operation in the `Car` class which returns a String representation of a car, i.e., putting all attributes in one joint String and return it. 
   
-4. Implement the `main` operation located in the `Main` class:
+5. Implement the `main` operation located in the `Main` class:
   - Create a new `CarRentalSystem` object
   - Add some cars to the system
   - Create some customers and have them rent and return cars using the `CarRentalSystem` operations
