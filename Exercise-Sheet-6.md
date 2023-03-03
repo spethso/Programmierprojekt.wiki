@@ -56,7 +56,7 @@ You are tasked with implementing a car rental system for a small car rental comp
 ### Tasks
 
 1. Define a `Car` class with the following attributes:
-  - `make` (String): the make of the car (e.g., "Toyota", "Honda", "Ford")
+  - `brand` (String): the brand of the car (e.g., "Toyota", "Honda", "Ford")
   - `model` (String): the model of the car (e.g., "Camry", "Accord", "Focus")
   - `year` (int): the year the car was made
   - `rented` (boolean): whether the car is currently rented or not (initially set to `false`)
