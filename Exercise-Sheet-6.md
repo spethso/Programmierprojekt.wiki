@@ -23,14 +23,14 @@ You are tasked with designing a social media platform where users can create pro
     
 3. Add a operation to the `User` class called `createPost(final String text)` that creates a new `Post` object and adds it to the list of posts for the user. Use the current date.
 
-4. Add a operation to the `User` class called `follow(final User user)` that adds the specified user to the list of users being followed by this user.
+4. Add a operation to the `User` class called `follow(final User user)` that adds the specified user to the list of users being followed by this user. Keep in mind also to update the followed user by adding this user in the set of followers.
 
 5. Add a operation to the `User` class called `getTimeline()` that returns a list of all the posts authored by users that this user is following.
 
 6. Create a `SocialMediaPlatform` class with the following property:
     * `users` (Set of User) - a set of all the users on the platform
     
-7. Add a operation to the `SocialMediaPlatform` class called `createUser(final String username)` that creates a new `User` object with the specified username, and adds it to the list of users on the platform.
+7. Add a operation to the `SocialMediaPlatform` class called `User createUser(final String username)` that creates a new `User` object with the specified username, and adds it to the list of users on the platform. The created user is returned.
 
 8. Add a operation to the `User` class called `getPostById(final int id)` that returns the `Post` object with the specified id, or throws a `NoSuchElementException` if no such post exists.
 
@@ -56,19 +56,19 @@ You are tasked with implementing a car rental system for a small car rental comp
 ### Tasks
 
 1. Define a `Car` class with the following attributes:
-  - `brand` (String): the brand of the car (e.g., "Toyota", "Honda", "Ford")
+  - `make` (String): the make of the car (e.g., "Toyota", "Honda", "Ford")
   - `model` (String): the model of the car (e.g., "Camry", "Accord", "Focus")
   - `year` (int): the year the car was made
   - `rented` (boolean): whether the car is currently rented or not (initially set to `false`)
   
 2. Define a `Customer` class with the following attributes:
   - `name` (String): the name of the customer
-  - `rentedCar` (Optional<Car>): the car that the customer has currently rented (initially set to `Optional.empty()`)
+  - `rentedCar` (Optional\<Car\>): the car that the customer has currently rented (initially set to `Optional.empty()`)
   
 3. Define a `CarRentalSystem` class with the following operations:
   - `addCar(final Car car)`: adds a new car to the system
   - `rentCar(final Car car, final Customer customer)`: rents the specified car to the specified customer (if the car is available for rent)
-  - `returnCar(final Car car)`: returns the specified car (sets the car's `rented` attribute to `false` and sets the customer's `rentedCar` attribute to `Optional.empty()`)
+  - `returnCar(final Customer customer)`: returns the car rented by the given customer (i.e., sets the car's `rented` attribute to `false` and sets the customer's `rentedCar` attribute to `Optional.empty()`)
   - `getAvailableCars()`: returns a list of all available cars (i.e., cars with `rented` set to `false`)
   - `getRentedCars()`: returns a list of all rented cars (i.e., cars with `rented` set to `true`)
   
