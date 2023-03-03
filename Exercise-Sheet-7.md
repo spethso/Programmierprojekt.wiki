@@ -4,6 +4,8 @@ In this exercise sheet, you will learn to develop object-oriented source code to
 
 ## Exercise: Library Management System
 
+**BROKEN EXERCISE**
+
 You have been tasked with building a library management system. The system should allow users to borrow books, return books, and search for books in the library.
 
 ### Requirements
@@ -62,35 +64,23 @@ Consider the following hierarchy of animal classes:
   * Mammal
     * Cat
     * Dog
-  * Bird
-    * Eagle
-    * Pigeon
 
 #### Tasks
 
 
-1. Create an `Animal` class that has a `name` field and a `speak` operation that prints `"Hello, I'm an animal"` to the console.
-2. Create a `Mammal` class that inherits from `Animal` and adds a `breed` field.
-3. Create a `Bird` class that inherits from `Animal` and adds a `wingspan` field.
-4. Create `Cat`, `Dog`, `Eagle`, and `Pigeon` classes that inherit from `Mammal` and `Bird` respectively, and add a `color` field to each.
+1. Create an `Animal` class that has a `name` field and a `speak` operation that prints its name with `System.out.format("I am %s and I am an animal.%n", name);` to the console. Provide also a getter operation for the name.
+2. Create a `Mammal` class that inherits from `Animal` and adds a `breed` field. Override the `speak` operation to print also the breed. Provide also a getter operation for the breed.
+4. Create `Cat` and `Dog` classes that inherit from `Mammal`.
 5. Override the `speak` operation in each subclass to print a message specific to the animal type. For example, the `speak` operation in the `Cat` class should print `"Meow!"`.
 
 ### Part 2: Zoo
 
-Now, imagine you are creating a zoo simulation. In addition to the animal hierarchy above, you want to represent different types of enclosures. You decide to create a `Zoo` class to manage the animals and enclosures.
-
+Now, imagine you are creating a zoo simulation. In addition to the animal hierarchy above, you a `Zoo` class to manage the animals.
 #### Tasks
 
-1. Create a `Zoo` class that has an `ArrayList` of `Animal` objects and a `displayAnimals` operation that prints the name and type of each animal in the zoo to the console.
-2. Add operations to the `Zoo` class to add and remove animals from the zoo.
-3. Create an `Enclosure` interface with operations for adding and removing animals from the enclosure.
-4. Create a `MammalEnclosure` class that implements the `Enclosure` interface and only allows `Mammal` objects to be added.
-5. Create a `BirdEnclosure` class that implements the `Enclosure` interface and only allows `Bird` objects to be added.
-6. Add operations to the `Zoo` class for adding and removing enclosures. 
-
-### Part 3: Challenge
-
-For a challenge, consider adding a `Fish` class to the animal hierarchy and a corresponding `FishEnclosure` class that implements the `Enclosure` interface and only allows `Fish` objects to be added. Update the `Zoo` class to allow for `FishEnclosure` objects and add a `displayEnclosures` operation that prints the names and types of each enclosure in the zoo to the console.
+1. Create a `Zoo` class that has an `ArrayList` of `Animal` objects and a `displayAnimals` operation which lets every animal speak.
+3. Implement an operation to add an animal to the zoo and an operation to remove an animal from the zoo.
+2. Run the `main` operation located in the `Main` class to see what happens.
 
 ## Exercise: Inheritance (Vehicles)
 
@@ -109,21 +99,21 @@ Create a set of classes to represent different types of vehicles. All vehicles h
 2. Create a subclass of "Vehicle" called "Car" with the following additional attributes and operations:
 - `doors`: an integer representing the number of doors on the car
 - a constructor to initialize these attributes
-- an implementation of the `getFuelType()` operation that returns "gasoline" 
-- an implementation of the `getMileage()` operation that returns the mileage of the car
+- an implementation of the `getFuelType()` operation that returns "electrical" 
+- an implementation of the `getMileage()` operation that returns the mileage of the car. Choose any hard coded value.
 
 3. Create a subclass of "Vehicle" called "Truck" with the following additional attributes and operations:
 - `cargoCapacity`: a double representing the maximum weight of cargo that the truck can carry in pounds
 - a constructor to initialize these attributes
 - an implementation of the `getFuelType()` operation that returns "diesel"
-- an implementation of the `getMileage()` operation that returns the mileage of the truck
+- an implementation of the `getMileage()` operation that returns the mileage of the truck. Choose any hard coded value.
 
 4. Create a subclass of "Car" called "SportsCar" with the following additional attributes and operations:
 - `hasSpoiler`: a boolean representing whether the sports car has a spoiler or not
 - a constructor to initialize these attributes
 - an implementation of the `getMileage()` operation that returns a higher mileage value than the parent class
 
-5. Create a main class that creates instances of each class and prints out their attributes.
+5. Implement the `main` operation located in the `Main` class to create instances of each vehicle and print their mileage and fuel type. You can additionally print other attributes as well.
 
 ## Exercise: Composition (Bookshelf and Book Class)
 
@@ -134,8 +124,8 @@ Create a `Bookshelf` class that represents a collection of books. The `Bookshelf
 
 The `Bookshelf` class should also have the following operations:
 
-- An operation to add a book to the bookshelf. If the bookshelf is already at maximum capacity, the operation should print an error message and not add the book.
-- An operation to remove a book from the bookshelf. If the bookshelf is empty, the operation should print an error message and not remove a book.
+- An operation to add a book to the bookshelf. If the bookshelf is already at maximum capacity, the operation should throw an `IllegalStateException` and not add the book.
+- An operation to remove a book from the bookshelf. If the bookshelf is empty does not contain the book, the operation should throw an `IllegalStateException`.
 - An operation to get the total number of pages of all the books on the bookshelf.
 
 Create a `Book` class that represents a book. The `Book` class should have the following properties:
@@ -149,7 +139,7 @@ The `Book` class should also have the following operations:
 - A constructor that takes in the title, author, and number of pages as arguments.
 - Getter operations for the title, author, and number of pages properties.
 
-Finally, create a `main` operation that creates a `Bookshelf` object and adds several `Book` objects to it. The `main` operation should also call the `getNumPages` operation of the `Bookshelf` object and print the total number of pages of all the books on the bookshelf.
+Finally, create in the `main` operation a `Bookshelf` object and add several `Book` objects to it. The `main` operation should also call the operation of the `Bookshelf` object to get the total number of pages and print this number.
 
 ### Bonus
 
