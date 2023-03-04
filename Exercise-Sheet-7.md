@@ -17,18 +17,19 @@ Consider the following hierarchy of animal classes:
 
 
 1. Create an `Animal` class that has a `name` field and a `speak` operation that prints its name with `System.out.format("I am %s and I am an animal.%n", name);` to the console. Provide also a getter operation for the name.
-2. Create a `Mammal` class that inherits from `Animal` and adds a `breed` field. Override the `speak` operation to print also the breed. Provide also a getter operation for the breed.
+2. Create a `Mammal` class that inherits from `Animal` and adds a `breed` field of type `String`. Override the `speak` operation to print also the breed. Provide also a getter operation for the breed.
 4. Create `Cat` and `Dog` classes that inherit from `Mammal`.
-5. Override the `speak` operation in each subclass to print a message specific to the animal type. For example, the `speak` operation in the `Cat` class should print `"Meow!"`.
+5. Override the `speak` operation in each subclass to print a message specific to the animal type in addition to the prints of the parent class. For example, the `speak` operation in the `Cat` class should also print `"Meow!"`.
+6. Implement an operation `meow` for `Cat` and `bark` for `Dog` to print `"Meow!"` and `"Wuff!"` respectively.
 
 ### Part 2: Zoo
 
 Now, imagine you are creating a zoo simulation. In addition to the animal hierarchy above, you a `Zoo` class to manage the animals.
 #### Tasks
 
-1. Create a `Zoo` class that has an `ArrayList` of `Animal` objects and a `displayAnimals` operation which lets every animal speak.
-3. Implement an operation to add an animal to the zoo and an operation to remove an animal from the zoo.
-2. Run the `main` operation located in the `Main` class to see what happens.
+1. Create a `Zoo` class that has a `Set` of `Animal` objects and a `displayAnimals` operation which lets every animal speak.
+2. Implement an operation to add an animal to the zoo and an operation to remove an animal from the zoo.
+3. Remove the comment for the code in the `main` operation located in the `Main` and run it to see what happens.
 
 ## Exercise: Inheritance (Vehicles)
 
@@ -36,30 +37,30 @@ Now, imagine you are creating a zoo simulation. In addition to the animal hierar
 
 Create a set of classes to represent different types of vehicles. All vehicles have a make, model, year, and weight. Some vehicles also have additional attributes. For example, a car has a number of doors and a truck has a cargo capacity. You should use inheritance to create a hierarchy of vehicle classes, with a base class representing the common attributes and operations, and derived classes representing the specific types of vehicles.
 
-1. Create an abstract class called "Vehicle" with the following attributes and operations:
+1. Create an abstract class called `Vehicle` with the following attributes and operations:
 - `make`: a string representing the make of the vehicle
 - `model`: a string representing the model of the vehicle
 - `year`: an integer representing the year the vehicle was made
-- `weight`: a double representing the weight of the vehicle in pounds
+- `weight`: a double representing the weight of the vehicle in kilos
 - a constructor to initialize these attributes
-- abstract operations: `getFuelType()` and `getMileage()`
+- abstract operations: `String getFuelType()` and `int getMileage()`
 
-2. Create a subclass of "Vehicle" called "Car" with the following additional attributes and operations:
+2. Create a subclass of `Vehicle` called `Car` with the following additional attributes and operations:
 - `doors`: an integer representing the number of doors on the car
 - a constructor to initialize these attributes
-- an implementation of the `getFuelType()` operation that returns "electrical" 
-- an implementation of the `getMileage()` operation that returns the mileage of the car. Choose any hard coded value.
+- an implementation of the `String getFuelType()` operation that returns "electrical" 
+- an implementation of the `int getMileage()` operation that returns the mileage of the car. Choose any hard coded value.
 
-3. Create a subclass of "Vehicle" called "Truck" with the following additional attributes and operations:
-- `cargoCapacity`: a double representing the maximum weight of cargo that the truck can carry in pounds
+3. Create a subclass of `Vehicle` called `Truck` with the following additional attributes and operations:
+- `cargoCapacity`: a double representing the maximum weight of cargo that the truck can carry in kilos
 - a constructor to initialize these attributes
-- an implementation of the `getFuelType()` operation that returns "diesel"
-- an implementation of the `getMileage()` operation that returns the mileage of the truck. Choose any hard coded value.
+- an implementation of the `String getFuelType()` operation that returns "diesel"
+- an implementation of the `int getMileage()` operation that returns the mileage of the truck. Choose any hard coded value.
 
-4. Create a subclass of "Car" called "SportsCar" with the following additional attributes and operations:
+4. Create a subclass of `Car` called `SportsCar` with the following additional attributes and operations:
 - `hasSpoiler`: a boolean representing whether the sports car has a spoiler or not
 - a constructor to initialize these attributes
-- an implementation of the `getMileage()` operation that returns a higher mileage value than the parent class
+- an implementation of the `int getMileage()` operation that returns a higher mileage value than the parent class
 
 5. Implement the `main` operation located in the `Main` class to create instances of each vehicle and print their mileage and fuel type. You can additionally print other attributes as well.
 
@@ -67,13 +68,13 @@ Create a set of classes to represent different types of vehicles. All vehicles h
 
 Create a `Bookshelf` class that represents a collection of books. The `Bookshelf` class should have the following properties:
 
-- A list of books (use an ArrayList to store the books)
+- A set of books (use an `TreeSet` to store the books)
 - A maximum capacity (number of books that the bookshelf can hold)
 
 The `Bookshelf` class should also have the following operations:
 
 - An operation to add a book to the bookshelf. If the bookshelf is already at maximum capacity, the operation should throw an `IllegalStateException` and not add the book.
-- An operation to remove a book from the bookshelf. If the bookshelf is empty does not contain the book, the operation should throw an `IllegalStateException`.
+- An operation to remove a book from the bookshelf. If the bookshelf is empty or does not contain the book, the operation should throw an `IllegalStateException`.
 - An operation to get the total number of pages of all the books on the bookshelf.
 
 Create a `Book` class that represents a book. The `Book` class should have the following properties:
@@ -97,24 +98,23 @@ Implement an operation in the `Book` class that checks whether two books are equ
 
 Create a Java program that demonstrates the use of polymorphism in object-oriented programming in the context of an employee management system. The program should consist of the following classes:
 
-1. An abstract class called `Employee` that has the following attributes:
+1. An abstract class called `Employee` that has the following attribute:
 
    - `String name`: the name of the employee.
-   - `double salary`: the salary of the employee.
 
    The `Employee` class should also have an abstract operation called `calculatePay()` that returns the pay for the employee based on their salary.
 
 2. Two subclasses that extend the `Employee` class:
 
-   - `SalariedEmployee` that has a constructor that takes a `name` and `salary` parameter, and implements the `calculatePay()` operation to return the employee's salary divided by 12 (for monthly pay).
-   - `HourlyEmployee` that has a constructor that takes a `name`, and `hourlyRate` parameter, and an additional attribute `hoursWorked`, and implements the `calculatePay()` operation to return the employee's hourly rate times the hours worked. Use the `salary` attribute for the `hourlyRate` parameter.
+   - `SalariedEmployee` that has an attribute `double salary` to store the employee's salary, and a constructor that takes a `name` and `salary` parameter. The class implements the `calculatePay()` operation to return the employee's salary divided by 12 (for monthly pay).
+   - `HourlyEmployee` that has a constructor that takes a `name`, and `hourlyRate` parameter. Furthermore, the class has the additional attributes `int hoursWorked` for the hours the employee worked and `double hourlyRate` to store the employee's hourly salary. Implements the `calculatePay()` operation to return the employee's hourly rate times the hours worked.
 
-3. A `PayrollSystem` class that contains a `main()` operation. In the `main()` operation, create a list of `Employee` objects that includes at least one `SalariedEmployee` and at least one `HourlyEmployee`. Loop through the list and call the `calculatePay()` operation for each object, and print the name of the employee and their pay to the console.
+3. A `Main` class that contains a `main()` operation. In the `main()` operation, create a list of `Employee` objects that includes at least one `SalariedEmployee` and at least one `HourlyEmployee`. Loop through the list and call the `calculatePay()` operation for each object, and print the name of the employee and their pay to the console.
 
 
 ## Exercise: Generics and Collections (Shopping Cart)
 
-Create a class `ShoppingCart` which represents a shopping cart for an online store, using Generics to allow the type of items to be specified at runtime. This shopping cart should support the following operations:
+Create a class `ShoppingCart` which represents a shopping cart for an online store, using Generics to allow the type of items to be specified at runtime. Therefore, the class should support `T` as type parameter on the class level. This shopping cart should support the following operations:
 
 1. `void addItem(T item)`: Adds the specified item to the cart.
 2. `void removeItem(T item)`: Removes the specified item from the cart.
@@ -126,7 +126,7 @@ Create a class `ShoppingCart` which represents a shopping cart for an online sto
 
 To test your implementation, implement the `main` operation so that it does the following:
 
-1. Creates an instance of the `ShoppingCart` class, specifying a type parameter of `String`, i.e., providing `String` in the diamon operator.
+1. Creates an instance of the `ShoppingCart` class, specifying a type parameter of `String`, i.e., providing `String` as the value for the type parmeter.
 2. Creates several `String` objects and adds them to the cart.
 3. Calls the `getCartSize` operation and prints the result.
 4. Calls the `contains` operation to check if a specific item is in the cart and prints the result.
