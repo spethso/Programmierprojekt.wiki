@@ -138,6 +138,7 @@ To test your implementation, implement the `main` operation so that it does the 
 ## Exercise: Implementing the Strategy Design Pattern in Java
 
 In this exercise, we will practice implementing the Strategy Design Pattern in Java. We will use a simple example of a game where a player can choose between different weapons to attack an enemy. The player can switch between weapons at runtime, and each weapon has a different attack strategy.
+To solve this exercise, create a new package `de.phl.programmierprojekt.strategydesign` and implement the classes in it.
 
 ### Tasks
 
@@ -159,7 +160,7 @@ In this exercise, we will practice implementing the Strategy Design Pattern in J
 
 9. Modify the `attack()` operation of the `Player` class to take an argument of type `Enemy`. When the `attack()` operation is called, it should call the `takeDamage()` operation of the `Enemy` object, passing in a random value between 1 and 10 as the amount of damage.
 
-10. In the `main()` operation, create an `Enemy` object and pass it to the `attack()` operation of the `Player` object. Verify that the enemy takes damage, and that the correct attack strategy is used.
+10. Create a `Main` class. In the `main()` operation, create an `Enemy` object and pass it to the `attack()` operation of the `Player` object. Verify that the enemy takes damage, and that the correct attack strategy is used.
 
 Congratulations, you have successfully implemented the Strategy Design Pattern in Java!
 
