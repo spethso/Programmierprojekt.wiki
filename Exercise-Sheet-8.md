@@ -91,5 +91,167 @@ classDiagram
     }
 ```
 
+## Exercise: UML Class Diagram Modelling
+
+In this exercise, you are going to model a simple banking system using UML class diagrams. You have been given the following Java classes:
+
+```java
+public abstract class BankAccount {
+    private final int accountNumber;
+    private final Holder accountHolder;
+    private double balance;
+    
+    public BankAccount(final int accountNumber, final Holder accountHolder, final double balance) {
+        this.accountNumber = accountNumber;
+        this.accountHolder = accountHolder;
+        this.balance = balance;
+    }
+    
+    public int getAccountNumber() {
+        return accountNumber;
+    }
+    
+    public Holder getAccountHolder() {
+        return accountHolder;
+    }
+    
+    public double getBalance() {
+        return balance;
+    }
+    
+    public void deposit(final double amount) {
+        balance += amount;
+    }
+    
+    public abstract void withdraw(final double amount) throws IllegalArgumentException;
+}
+
+public class SavingsAccount extends BankAccount {
+    private final double interestRate;
+    
+    public SavingsAccount(final int accountNumber, final Holder accountHolder, final double balance, final double interestRate) {
+        super(accountNumber, accountHolder, balance);
+        this.interestRate = interestRate;
+    }
+    
+    public double getInterestRate() {
+        return interestRate;
+    }
+    
+    public double calculateInterest() {
+        return getBalance() * interestRate;
+    }
+    
+    @Override
+    public void withdraw(final double amount) throws IllegalArgumentException {
+        if (getBalance() - amount < 0) {
+            throw new IllegalArgumentException("Withdrawal amount exceeds balance.");
+        }
+        setBalance(getBalance() - amount);
+    }
+}
+
+public class CheckingAccount extends BankAccount {
+    private final double overdraftLimit;
+    
+    public CheckingAccount(final int accountNumber, final Holder accountHolder, final double balance, final double overdraftLimit) {
+        super(accountNumber, accountHolder, balance);
+        this.overdraftLimit = overdraftLimit;
+    }
+    
+    public double getOverdraftLimit() {
+        return overdraftLimit;
+    }
+    
+    @Override
+    public void withdraw(final double amount) throws IllegalArgumentException {
+        if (getBalance() - amount < -overdraftLimit) {
+            throw new IllegalArgumentException("Withdrawal amount exceeds overdraft limit.");
+        }
+        setBalance(getBalance() - amount);
+    }
+}
+
+public class Bank {
+    private final String name;
+    private final Set<BankAccount> accounts;
+    private final Set<Holder> holders;
+    
+    public Bank(final String name) {
+        this.name = name;
+        this.accounts = new HashSet<>();
+        this.holders = new HashSet<>();
+    }
+    
+    public String getName() {
+        return name;
+    }
+    
+    public void addAccount(final BankAccount account) {
+        accounts.add(account);
+    }
+    
+    public void addHolder(final Holder holder) {
+        holders.add(holder);
+    }
+    
+    public double getTotalBalance() {
+        double total = 0;
+        for (BankAccount account : accounts) {
+            total += account.getBalance();
+        }
+        return total;
+    }
+    
+    public Set<Holder> getHolders() {
+        return holders;
+    }
+}
+
+public class Holder {
+    private final String name;
+    private final Set<BankAccount> accounts;
+    
+    public Holder(final String name) {
+        this.name = name;
+        this.accounts = new HashSet<>();
+    }
+    
+    public String getName() {
+        return name;
+    }
+    
+    public void addAccount(final BankAccount account) {
+        accounts.add(account);
+    }
+    
+    public Set<BankAccount> getAccounts() {
+        return accounts;
+    }
+}
+```
+
+### Tasks
+
+1. Draw a UML class diagram for the classes `BankAccount`, `SavingsAccount`, `CheckingAccount`, `Bank`, and `Holder`.
+2. Represent the attributes as associations when ever it makes sense. Pay attention to multiplicities, roles, and descriptions.
+3. In the UML class diagram, add a new operation to `Bank` for a holder to open a new bank account and remove the `addAccount` operation.
+4. Update the source code respectively.
+
+
+## Exercise: Online Shopping Checkout
+
+You are tasked with modeling an online shopping checkout process using UML sequence diagrams. The checkout process includes adding items to the shopping cart, entering payment and shipping information, and placing an order.
+
+### Tasks
+
+1. Create a UML sequence diagram that models the process of adding items to the shopping cart. Include the following actors: customer, shopping cart, and item. The customer should be able to add one or more items to the shopping cart and view the contents of the shopping cart.
+
+2. Extend the sequence diagram from task 1 to model the process of entering payment and shipping information. Include the following actors: customer, shopping cart, payment gateway, and shipping provider. The customer should be able to enter payment and shipping information and view the order summary. If the payment information is invalid, the customer should be prompted to re-enter the information.
+
+3. Extend the sequence diagram from task 2 to model the process of placing an order. Include the following actors: customer, shopping cart, payment gateway, shipping provider, and order management system. The customer should be able to place the order and receive a confirmation. If the order cannot be processed, the customer should be notified of the error.
+
+Note: The UML sequence diagram should include appropriate labels and messages for each step of the process.
+
 
 **Next Sheet**: [_Lambdas and Java Streams API_](Exercise-Sheet-9)
