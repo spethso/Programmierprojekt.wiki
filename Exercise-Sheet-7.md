@@ -134,4 +134,34 @@ To test your implementation, implement the `main` operation so that it does the 
 6. Calls the `getCartItems` operation to get a list of all the items in the cart and prints the result.
 7. Additionally repeat tasks 1 to 6 with a new `ShoppingCart` instance and another type which is not `String`.
 
+
+## Exercise: Implementing the Strategy Design Pattern in Java
+
+In this exercise, we will practice implementing the Strategy Design Pattern in Java. We will use a simple example of a game where a player can choose between different weapons to attack an enemy. The player can switch between weapons at runtime, and each weapon has a different attack strategy.
+
+### Tasks
+
+1. Create an interface called `AttackStrategy` with a single operation called `attack()`. This operation should take no arguments and return void.
+
+2. Create three classes that implement the `AttackStrategy` interface: `SwordAttackStrategy`, `AxeAttackStrategy`, and `BowAttackStrategy`. Each class should have its own implementation of the `attack()` operation. For example, `SwordAttackStrategy` might use a sword to attack, while `BowAttackStrategy` might use a bow and arrow. As implementation, print out the respective attack on the console, e.g., "A mighty sword attack!" for the `SwordAttackStrategy`.
+
+3. Create a class called `Player` that has a private attribute of type `AttackStrategy` and a public operation called `attack()`. This operation should simply call the `attack()` operation of the current attack strategy object.
+
+4. Add a public operation to the `Player` class called `changeAttackStrategy(final strategy AttackStrategy)`. This operation should take an argument of type `AttackStrategy` and set the attribute to this value.
+
+5. In the `main()` operation, create a `Player` object and set its attack strategy to a `SwordAttackStrategy`. Then, call the `attack()` operation of the `Player` object. Verify that the correct attack strategy is used.
+
+6. Change the attack strategy of the `Player` object to an `AxeAttackStrategy`. Call the `attack()` operation again and verify that the correct attack strategy is used.
+
+7. Change the attack strategy of the `Player` object to a `BowAttackStrategy`. Call the `attack()` operation again and verify that the correct attack strategy is used.
+
+8. Create a new class called `Enemy` with a public operation called `takeDamage(int damage)`. This operation should simply print a message to the console indicating that the enemy has taken the given amount of damage.
+
+9. Modify the `attack()` operation of the `Player` class to take an argument of type `Enemy`. When the `attack()` operation is called, it should call the `takeDamage()` operation of the `Enemy` object, passing in a random value between 1 and 10 as the amount of damage.
+
+10. In the `main()` operation, create an `Enemy` object and pass it to the `attack()` operation of the `Player` object. Verify that the enemy takes damage, and that the correct attack strategy is used.
+
+Congratulations, you have successfully implemented the Strategy Design Pattern in Java!
+
+
 **Next Sheet**: [_Modelling (e.g., UML class diagram)_](Exercise-Sheet-8)
