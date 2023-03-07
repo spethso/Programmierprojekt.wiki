@@ -118,10 +118,12 @@ public abstract class BankAccount {
     public double getBalance() {
         return balance;
     }
-    
-    public void deposit(final double amount) {
-        balance += amount;
+
+    protected void setBalance(final double balance) {
+        this.balance = balance;
     }
+    
+    public abstract void deposit(final double amount) throws IllegalArgumentException;
     
     public abstract void withdraw(final double amount) throws IllegalArgumentException;
 }
@@ -149,6 +151,14 @@ public class SavingsAccount extends BankAccount {
         }
         setBalance(getBalance() - amount);
     }
+
+    @Override
+    public void deposit(double amount) throws IllegalArgumentException {
+        if (amount < 0) {
+            throw new IllegalArgumentException("Deposit amount must be positive.");
+        }
+        setBalance(getBalance() + amount);
+    }
 }
 
 public class CheckingAccount extends BankAccount {
@@ -169,6 +179,14 @@ public class CheckingAccount extends BankAccount {
             throw new IllegalArgumentException("Withdrawal amount exceeds overdraft limit.");
         }
         setBalance(getBalance() - amount);
+    }
+
+    @Override
+    public void deposit(double amount) throws IllegalArgumentException {
+        if (amount < 0) {
+            throw new IllegalArgumentException("Deposit amount must be positive.");
+        }
+        setBalance(getBalance() + amount);
     }
 }
 
