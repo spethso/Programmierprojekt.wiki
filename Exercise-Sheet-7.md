@@ -68,7 +68,7 @@ Create a set of classes to represent different types of vehicles. All vehicles h
 
 Create a `Bookshelf` class that represents a collection of books. The `Bookshelf` class should have the following properties:
 
-- A set of books (use an `TreeSet` to store the books)
+- A set of books (use an `HashSet` to store the books)
 - A maximum capacity (number of books that the bookshelf can hold)
 
 The `Bookshelf` class should also have the following operations:
